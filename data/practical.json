@@ -1,0 +1,282 @@
+{
+  "meta": {
+    "schemaVersion": "1.0",
+    "title": "Antes de viajar e frases úteis",
+    "checkedAt": "2026-12-23",
+    "language": "pt-BR",
+    "scope": "Brasileiros com passaporte comum, viagem turística em janeiro e fevereiro de 2027.",
+    "note": "Conferir os requisitos oficiais novamente antes do embarque; situação individual de imigração não foi verificada."
+  },
+  "entryRequirements": [
+    {
+      "id": "uk-eta",
+      "title": "Reino Unido · Londres",
+      "cityIds": [
+        "london"
+      ],
+      "status": "required",
+      "summary": "Na visita turística comum, brasileiros precisam de ETA aprovada antes de viajar ao Reino Unido, em regra sem visto de turismo.",
+      "action": "Cada viajante solicita sua ETA pelo site ou app oficial, usando o passaporte com que viajará. Fazer com antecedência e aguardar a decisão.",
+      "currentStatus": "Exigência para brasileiros em vigor desde 08/01/2025; lista oficial consultada atualizada em 10/12/2026.",
+      "officialUrl": "https://www.gov.uk/eta",
+      "applyUrl": "https://www.gov.uk/eta/apply",
+      "sourceIds": [
+        "uk-eta-list",
+        "uk-eta-overview",
+        "uk-eta-apply"
+      ],
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "schengen-visa",
+      "title": "Espanha, França, Bélgica, Alemanha e Suíça",
+      "cityIds": [
+        "madrid",
+        "paris",
+        "brussels",
+        "berlin",
+        "zurich"
+      ],
+      "status": "visa-exempt",
+      "summary": "Brasileiros com passaporte comum são dispensados de visto para turismo de curta duração, até 90 dias em qualquer período de 180 dias no conjunto do espaço Schengen.",
+      "action": "Levar passaporte válido e manter comprovantes de hospedagem e retorno acessíveis. O período é compartilhado entre esses países; não são 90 dias em cada um.",
+      "currentStatus": "Isenção confirmada em fontes oficiais da União Europeia e da representação suíça no Brasil.",
+      "officialUrl": "https://eur-lex.europa.eu/eli/agree_internation/2012/508/2022-10-01/eng",
+      "sourceIds": [
+        "eu-brazil-visa",
+        "swiss-brazil-visa"
+      ],
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "etias",
+      "title": "ETIAS · previsão, ainda sem pedidos abertos",
+      "cityIds": [
+        "madrid",
+        "paris",
+        "brussels",
+        "berlin",
+        "zurich"
+      ],
+      "status": "not-operational-recheck",
+      "summary": "Em 23/12/2026, o portal oficial informa que o ETIAS ainda não está em operação e não recebe solicitações. Anúncios governamentais indicam lançamento previsto em 2027, sem data exata de início confirmada na orientação consultada.",
+      "action": "Reconfirmar no portal da União Europeia antes do embarque de janeiro. Não tratar o ETIAS como autorização já emitida, disponível ou exigida hoje; seguir a regra que estiver oficialmente vigente na viagem.",
+      "officialUrl": "https://travel-europe.europa.eu/etias",
+      "sourceIds": [
+        "eu-etias-status",
+        "official-etias-forecast"
+      ],
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "ees",
+      "title": "EES · registro na fronteira",
+      "cityIds": [
+        "madrid",
+        "paris",
+        "brussels",
+        "berlin",
+        "zurich"
+      ],
+      "status": "operational-at-border",
+      "summary": "O EES é o sistema de registro de entrada e saída na fronteira, com dados do passaporte e biometria. A União Europeia informa operação completa desde 10/04/2026.",
+      "action": "Seguir as orientações do controle de fronteira. Esse registro é diferente da solicitação online de ETA britânica ou do futuro ETIAS.",
+      "officialUrl": "https://travel-europe.europa.eu/en/ees/faq",
+      "sourceIds": [
+        "eu-ees"
+      ],
+      "checkedAt": "2026-12-23"
+    }
+  ],
+  "languages": [
+    {
+      "cityId": "madrid",
+      "city": "Madri",
+      "country": "Espanha",
+      "languages": [
+        "Espanhol"
+      ],
+      "phraseLanguage": "es",
+      "note": "Usar as frases em espanhol."
+    },
+    {
+      "cityId": "london",
+      "city": "Londres",
+      "country": "Reino Unido",
+      "languages": [
+        "Inglês"
+      ],
+      "phraseLanguage": "en",
+      "note": "Usar as frases em inglês."
+    },
+    {
+      "cityId": "brussels",
+      "city": "Bruxelas",
+      "country": "Bélgica",
+      "languages": [
+        "Francês",
+        "Neerlandês"
+      ],
+      "phraseLanguage": "fr",
+      "note": "Bruxelas é oficialmente bilíngue; as frases em francês atendem bem ao roteiro central. A Bélgica também tem o alemão como idioma oficial nacional."
+    },
+    {
+      "cityId": "paris",
+      "city": "Paris",
+      "country": "França",
+      "languages": [
+        "Francês"
+      ],
+      "phraseLanguage": "fr",
+      "note": "Usar as frases em francês; começar com Bonjour."
+    },
+    {
+      "cityId": "berlin",
+      "city": "Berlim",
+      "country": "Alemanha",
+      "languages": [
+        "Alemão"
+      ],
+      "phraseLanguage": "de",
+      "note": "Usar as frases em alemão ou perguntar se falam inglês."
+    },
+    {
+      "cityId": "zurich",
+      "city": "Zurique",
+      "country": "Suíça",
+      "languages": [
+        "Alemão; suíço-alemão no cotidiano"
+      ],
+      "phraseLanguage": "de",
+      "note": "Alemão padrão é compreendido e apropriado para estas frases. A Suíça tem alemão, francês, italiano e romanche como idiomas nacionais."
+    }
+  ],
+  "phraseLanguages": [
+    {
+      "code": "pt",
+      "label": "Português"
+    },
+    {
+      "code": "en",
+      "label": "Inglês"
+    },
+    {
+      "code": "es",
+      "label": "Espanhol"
+    },
+    {
+      "code": "fr",
+      "label": "Francês"
+    },
+    {
+      "code": "de",
+      "label": "Alemão"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "hotel-checkin",
+      "context": "Chegada ao hotel",
+      "pt": "Olá, temos uma reserva em nome de [nome].",
+      "en": "Hello, we have a reservation under [name].",
+      "es": "Hola, tenemos una reserva a nombre de [nombre].",
+      "fr": "Bonjour, nous avons une réservation au nom de [nom].",
+      "de": "Guten Tag, wir haben eine Reservierung auf den Namen [Name]."
+    },
+    {
+      "id": "hotel-breakfast",
+      "context": "Café da manhã no hotel",
+      "pt": "Que horas é servido o café da manhã?",
+      "en": "What time is breakfast served?",
+      "es": "¿A qué hora se sirve el desayuno?",
+      "fr": "À quelle heure le petit-déjeuner est-il servi ?",
+      "de": "Um wie viel Uhr wird das Frühstück serviert?"
+    },
+    {
+      "id": "restaurant-order",
+      "context": "Fazer um pedido",
+      "pt": "Gostaríamos de pedir [prato], por favor.",
+      "en": "We would like to order [dish], please.",
+      "es": "Quisiéramos pedir [plato], por favor.",
+      "fr": "Nous voudrions commander [plat], s’il vous plaît.",
+      "de": "Wir möchten bitte [Gericht] bestellen."
+    },
+    {
+      "id": "restaurant-bill",
+      "context": "Pedir a conta",
+      "pt": "Pode trazer a conta, por favor?",
+      "en": "Could we have the bill, please?",
+      "es": "¿Nos trae la cuenta, por favor?",
+      "fr": "L’addition, s’il vous plaît.",
+      "de": "Die Rechnung, bitte."
+    },
+    {
+      "id": "pay-by-card",
+      "context": "Pagar com cartão",
+      "pt": "Podemos pagar com cartão?",
+      "en": "Can we pay by card?",
+      "es": "¿Podemos pagar con tarjeta?",
+      "fr": "Pouvons-nous payer par carte ?",
+      "de": "Können wir mit Karte bezahlen?"
+    },
+    {
+      "id": "speak-english",
+      "context": "Pedir ajuda em inglês",
+      "pt": "Vocês falam inglês?",
+      "en": "Do you speak English?",
+      "es": "¿Habla inglés?",
+      "fr": "Parlez-vous anglais ?",
+      "de": "Sprechen Sie Englisch?"
+    }
+  ],
+  "sources": [
+    {
+      "id": "uk-eta-list",
+      "title": "GOV.UK — Immigration Rules Appendix ETA National List",
+      "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "uk-eta-overview",
+      "title": "GOV.UK — Electronic travel authorisation overview",
+      "url": "https://www.gov.uk/eta",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "uk-eta-apply",
+      "title": "GOV.UK — Apply for an ETA",
+      "url": "https://www.gov.uk/eta/apply",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "eu-brazil-visa",
+      "title": "EUR-Lex — Acordo União Europeia/Brasil, passaportes comuns e 90/180 dias",
+      "url": "https://eur-lex.europa.eu/eli/agree_internation/2012/508/2022-10-01/eng",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "swiss-brazil-visa",
+      "title": "Representação suíça no Brasil — Turismo e isenção de visto",
+      "url": "https://www.schweiz-brasilien.eda.admin.ch/pt/visto-entrada-e-residencia-na-suica",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "eu-etias-status",
+      "title": "União Europeia — ETIAS, situação e solicitações",
+      "url": "https://travel-europe.europa.eu/etias/how-to-apply/what-you-need-to-apply",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "official-etias-forecast",
+      "title": "Governo da Polônia — Lançamento do ETIAS previsto para 2027, data a anunciar",
+      "url": "https://www.gov.pl/web/usa-en/Introduction-of-ETIAS",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "eu-ees",
+      "title": "União Europeia — Perguntas frequentes sobre EES",
+      "url": "https://travel-europe.europa.eu/en/ees/faq",
+      "checkedAt": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,2795 @@
+{
+  "meta": {
+    "schemaVersion": "1.0",
+    "title": "Eurotour 2027 — roteiro flexível para revisão",
+    "updated": "2026-12-23",
+    "startDate": "2027-01-12",
+    "europeArrival": "2027-01-13",
+    "endDate": "2027-02-08",
+    "language": "pt-BR",
+    "nights": 26,
+    "travelDays": 28,
+    "pace": "Uma escolha principal por dia, com pausas e possibilidade de trocar ou pular; datas de passeio remanejáveis.",
+    "breakfastIncluded": true,
+    "allTimesLocal": true,
+    "reviewStatus": "pending",
+    "humanApproval": "Todas as sugestões aguardam revisão humana; nenhum revisor foi identificado como autor ou aprovador.",
+    "privacyNote": "Conteúdo público limitado a roteiro, hotéis/endereço público e horários de transporte. Documentos, códigos de reserva, assentos, PIN, pagamentos, pontos e links privados não publicados.",
+    "sourceNote": "Reservas e horários conferidos em documentos privados em 23/12/2026; links públicos são fontes de pesquisa, não confirmação ao vivo de operação.",
+    "mapsNote": "Links abrem busca ou direção do hotel ao ponto de interesse; não significam rota medida ou validada em campo.",
+    "runningNote": "Terça/quinta/sábado apenas como preferência opcional; sem meta de distância ou esforço, após clarear e com piso adequado. Popularidade não garante segurança.",
+    "mealNote": "Café da manhã nos hotéis; almoços, jantares e pausas são sugestões, sem consumo obrigatório.",
+    "currencyNote": "Cada referência mantém a moeda original. Valores atuais não são promessa de disponibilidade futura.",
+    "mountainNote": "Uma montanha na estadia suíça; Rigi entre 05 e 07/02 conforme previsão, preservando 06/02. Sem trilha exposta."
+  },
+  "cities": [
+    {
+      "id": "madrid",
+      "name": "Madri",
+      "country": "Espanha",
+      "currency": "EUR",
+      "timezone": "Europe/Madrid",
+      "languages": [
+        "espanhol"
+      ],
+      "stay": {
+        "checkIn": "2027-01-13",
+        "checkOut": "2027-01-17",
+        "nights": 4
+      },
+      "hotel": {
+        "name": "Mercure Madrid Centro",
+        "address": "Calle Lope De Vega 49 - 28014 MADRID - Spain",
+        "checkInPolicy": "O quarto está disponível a partir das 15:00.",
+        "checkOutPolicy": "O quarto deve ser liberado no mais tardar às 12:00.",
+        "breakfastIncluded": true,
+        "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mercure%20Madrid%20Centro%2C%20Calle%20Lope%20De%20Vega%2049%20-%2028014%20MADRID%20-%20Spain",
+        "sourceUrls": []
+      },
+      "sourceUrls": [],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "comment": null
+      },
+      "why": "Quatro noites deixam três dias inteiros para começar a viagem devagar: Prado, Letras/centro e Retiro, com possibilidade de trocar o museu por outro interesse.",
+      "gettingAroundNote": "Letras, Prado e Retiro combinam com caminhadas por setor desde o hotel. Para o Palácio ou se o tempo estiver ruim, usar metrô ou Uber pontual e passear apenas nos arredores; não há obrigação de cruzar o centro inteiro a pé.",
+      "mealNote": "Café da manhã no hotel. Almoço ou jantar simples no Barrio de las Letras pode entrar durante a caminhada, conforme fome e vontade; nenhuma refeição tem horário marcado.",
+      "mealSuggestions": []
+    },
+    {
+      "id": "london",
+      "name": "Londres",
+      "country": "Reino Unido",
+      "currency": "GBP",
+      "timezone": "Europe/London",
+      "languages": [
+        "inglês"
+      ],
+      "stay": {
+        "checkIn": "2027-01-17",
+        "checkOut": "2027-01-23",
+        "nights": 6
+      },
+      "hotel": {
+        "name": "ibis London Blackfriars",
+        "address": "49 Blackfriars road - SE1 8NZ LONDON - United Kingdom",
+        "checkInPolicy": "O quarto está disponível a partir das 15:00 salvo em caso de Early Check In.",
+        "checkOutPolicy": "O quarto deve ser liberado no mais tardar às 12:00.",
+        "breakfastIncluded": true,
+        "mapsUrl": "https://www.google.com/maps/search/?api=1&query=ibis%20London%20Blackfriars%2C%2049%20Blackfriars%20road%20-%20SE1%208NZ%20LONDON%20-%20United%20Kingdom",
+        "sourceUrls": []
+      },
+      "sourceUrls": [],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "comment": null
+      },
+      "why": "Seis noites deixam cinco dias inteiros para dividir Londres em bairros, com dias cobertos e passeios pela margem do rio sem correria.",
+      "gettingAroundNote": "South Bank e Bankside ficam bem para explorar a partir da base. Para Westminster, British Museum e Covent Garden, escolher metrô ou Uber pontual até o setor e caminhar ali; não tentar percorrer toda Londres a pé. Eurostar sai de St Pancras International, não de Blackfriars.",
+      "mealNote": "Café da manhã no hotel. Borough Market é uma opção de almoço ou lanche no passeio por Bankside, sem compra ou consumo obrigatório; conferir a abertura na data.",
+      "mealSuggestions": [
+        {
+          "attractionId": "london-bankside-borough",
+          "name": "Borough Market",
+          "why": "Caminhar para leste desde a área do hotel e escolher algo no mercado; sem refeição ou consumo obrigatório.",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Borough%20Market%2C%20London",
+          "hotelDirectionsUrl": "https://www.google.com/maps/dir/?api=1&origin=ibis+London+Blackfriars%2C+49+Blackfriars+road+-+SE1+8NZ+LONDON+-+United+Kingdom&destination=Borough+Market%2C+London&travelmode=walking",
+          "sourceUrls": [
+            "https://boroughmarket.org.uk/traders/the-borough-market-store/",
+            "https://www.visitlondon.com/things-to-do/london-areas/south-bank"
+          ],
+          "note": "Sugestão opcional para almoço, jantar ou pausa; conferir abertura e menu. Café da manhã permanece no hotel."
+        }
+      ]
+    },
+    {
+      "id": "brussels",
+      "name": "Bruxelas",
+      "country": "Bélgica",
+      "currency": "EUR",
+      "timezone": "Europe/Brussels",
+      "languages": [
+        "francês",
+        "neerlandês"
+      ],
+      "stay": {
+        "checkIn": "2027-01-23",
+        "checkOut": "2027-01-26",
+        "nights": 3
+      },
+      "hotel": {
+        "name": "ibis Brussels off Grand Place",
+        "address": "Grasmarkt 100, Rue du Marché aux Herbes 100 - 1000 BRUSSELS - Belgium",
+        "checkInPolicy": "O quarto está disponível a partir das 15:00.",
+        "checkOutPolicy": "O quarto deve ser liberado no mais tardar às 11:00.",
+        "breakfastIncluded": true,
+        "mapsUrl": "https://www.google.com/maps/search/?api=1&query=ibis%20Brussels%20off%20Grand%20Place%2C%20Grasmarkt%20100%2C%20Rue%20du%20March%C3%A9%20aux%20Herbes%20100%20-%201000%20BRUSSELS%20-%20Belgium",
+        "sourceUrls": []
+      },
+      "sourceUrls": [],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "comment": null
+      },
+      "why": "Três noites deixam dois dias inteiros: um centro histórico compacto e outro dia para continuar Bruxelas ou escolher Bruges, sem combinar Gante.",
+      "gettingAroundNote": "Grand-Place e galerias permitem começar a pé pelo hotel. Mont des Arts/Sablon têm subida: encurtar ou usar um deslocamento pontual conforme disposição. Para Bruges, Brussels Central é conveniente; o Eurostar usa Brussels Midi/Zuid, outra estação.",
+      "mealNote": "Café da manhã no hotel. Uma pausa de almoço ou jantar perto das galerias evita deslocamento só para comer. Se escolherem Bruges, deixar as refeições por lá conforme vontade.",
+      "mealSuggestions": [
+        {
+          "attractionId": "brussels-bouillon",
+          "name": "Bouillon Bruxelles",
+          "why": "Perto das galerias e da Grand-Place; opção se estiverem por ali.",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bouillon%20Bruxelles%2C%20Rue%20des%20Dominicains%207%2C%20Bruxelles",
+          "hotelDirectionsUrl": "https://www.google.com/maps/dir/?api=1&origin=ibis+Brussels+off+Grand+Place%2C+Grasmarkt+100%2C+Rue+du+March%C3%A9+aux+Herbes+100+-+1000+BRUSSELS+-+Belgium&destination=Bouillon+Bruxelles%2C+Rue+des+Dominicains+7%2C+Bruxelles&travelmode=walking",
+          "sourceUrls": [
+            "https://bouillonbruxelles.com/fr/menu/notre-carte"
+          ],
+          "note": "Sugestão opcional para almoço, jantar ou pausa; conferir abertura e menu. Café da manhã permanece no hotel."
+        }
+      ]
+    },
+    {
+      "id": "paris",
+      "name": "Paris",
+      "country": "França",
+      "currency": "EUR",
+      "timezone": "Europe/Paris",
+      "languages": [
+        "francês"
+      ],
+      "stay": {
+        "checkIn": "2027-01-26",
+        "checkOut": "2027-02-01",
+        "nights": 6
+      },
+      "hotel": {
+        "name": "ibis Paris Bastille Opera 11th",
+        "address": "15 rue Breguet - 75011 PARIS - France",
+        "checkInPolicy": "O quarto está disponível a partir das 14:00 salvo em caso de Early Check In.",
+        "checkOutPolicy": "O quarto deve ser liberado no mais tardar às 12:00 salvo em caso de Late Check Out.",
+        "breakfastIncluded": true,
+        "mapsUrl": "https://www.google.com/maps/search/?api=1&query=ibis%20Paris%20Bastille%20Opera%2011th%2C%2015%20rue%20Breguet%20-%2075011%20PARIS%20-%20France",
+        "sourceUrls": []
+      },
+      "sourceUrls": [],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "comment": null
+      },
+      "why": "Seis noites deixam cinco dias inteiros para bairros, um museu principal e a escolha de Versailles, com espaço para chuva, descanso e mudança de planos.",
+      "gettingAroundNote": "Marais e Bastille favorecem caminhar por bairro desde a base. Para Eiffel/Trocadéro, Montmartre e museus mais distantes, usar metrô ou Uber pontual e fazer a caminhada apenas no setor. Versailles é viável de RER C até Versailles Château–Rive Gauche, seguido de cerca de 10 min a pé; conferir obras. O voo para Berlim sai de CDG, não de Orly.",
+      "mealNote": "Café da manhã no hotel. Bouillon République pode entrar se estiverem no norte do Marais/République; se houver fila, escolher algo próximo sem obrigação. Em 01/02, confirmar com o hotel café antecipado ou opção para levar; disponibilidade não confirmada.",
+      "mealSuggestions": [
+        {
+          "attractionId": "paris-bouillon",
+          "name": "Bouillon République",
+          "why": "Opção se estiverem no norte do Marais/République, sem atravessar a cidade só para comer.",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bouillon%20R%C3%A9publique%2C%2039%20Boulevard%20du%20Temple%2C%20Paris",
+          "hotelDirectionsUrl": "https://www.google.com/maps/dir/?api=1&origin=ibis+Paris+Bastille+Opera+11th%2C+15+rue+Breguet+-+75011+PARIS+-+France&destination=Bouillon+R%C3%A9publique%2C+39+Boulevard+du+Temple%2C+Paris&travelmode=walking",
+          "sourceUrls": [
+            "https://bouillonlesite.com/bouillon-republique",
+            "https://bouillonlesite.com/cartes/republique.html"
+          ],
+          "note": "Sugestão opcional para almoço, jantar ou pausa; conferir abertura e menu. Café da manhã permanece no hotel."
+        }
+      ]
+    },
+    {
+      "id": "berlin",
+      "name": "Berlim",
+      "country": "Alemanha",
+      "currency": "EUR",
+      "timezone": "Europe/Berlin",
+      "languages": [
+        "alemão"
+      ],
+      "stay": {
+        "checkIn": "2027-02-01",
+        "checkOut": "2027-02-04",
+        "nights": 3
+      },
+      "hotel": {
+        "name": "Mercure Hotel Berlin City",
+        "address": "Invalidenstrasse 38 - 10115 BERLIN - Germany",
+        "checkInPolicy": "O quarto está disponível a partir das 15:00 salvo em caso de Early Check In.",
+        "checkOutPolicy": "O quarto deve ser liberado no mais tardar às 12:00 salvo em caso de Late Check Out.",
+        "breakfastIncluded": true,
+        "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mercure%20Hotel%20Berlin%20City%2C%20Invalidenstrasse%2038%20-%2010115%20BERLIN%20-%20Germany",
+        "sourceUrls": []
+      },
+      "sourceUrls": [],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "comment": null
+      },
+      "why": "Três noites deixam só dois dias inteiros: um para o Memorial do Muro na Bernauer Straße e outro para Brandemburgo/Topografia do Terror, sem acumular setores distantes.",
+      "gettingAroundNote": "Berlim deve ser explorada por setores, combinando transporte público ou Uber pontual com caminhada local. Não é uma proposta de conhecer a cidade inteira a pé desde o hotel. Bernauer Straße cabe em uma saída; Brandemburgo e Topografia ficam para outra, com possibilidade de escolher apenas um foco.",
+      "mealNote": "Café da manhã no hotel. Almoço ou jantar informal pode ser escolhido no setor visitado, sem atravessar Berlim por um restaurante ou marcar refeição com hora apertada.",
+      "mealSuggestions": []
+    },
+    {
+      "id": "zurich",
+      "name": "Zurique",
+      "country": "Suíça",
+      "currency": "CHF",
+      "timezone": "Europe/Zurich",
+      "languages": [
+        "alemão; dialeto suíço-alemão no uso cotidiano"
+      ],
+      "stay": {
+        "checkIn": "2027-02-04",
+        "checkOut": "2027-02-08",
+        "nights": 4
+      },
+      "hotel": {
+        "name": "ibis Styles Zurich City Center",
+        "address": "Stampfenbachstrasse 60 - 8006 ZURICH - Switzerland",
+        "checkInPolicy": "O quarto está disponível a partir das 15:00.",
+        "checkOutPolicy": "O quarto deve ser liberado no mais tardar às 12:00.",
+        "breakfastIncluded": true,
+        "mapsUrl": "https://www.google.com/maps/search/?api=1&query=ibis%20Styles%20Zurich%20City%20Center%2C%20Stampfenbachstrasse%2060%20-%208006%20ZURICH%20-%20Switzerland",
+        "sourceUrls": []
+      },
+      "sourceUrls": [],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "comment": null
+      },
+      "why": "Quatro noites deixam três dias inteiros, preservando 06/02 para o aniversário de Léa e os 11 anos de casamento e escolhendo uma única montanha conforme previsão.",
+      "gettingAroundNote": "Centro histórico e Limmat permitem caminhadas em blocos curtos. Bellevue/lago ficam mais adiante: bonde ou Uber pontual poupam a aproximação. Para Rigi, rota simples Zürich HB → Arth-Goldau → cremalheira a Rigi Kulm, voltando pelo mesmo caminho; sem trilha exposta. A visita de montanha pode trocar entre 05 e 07/02.",
+      "mealNote": "Café da manhã no hotel. Swiss Chuchi e Le Dézaley são alternativas para escolher um jantar de preço moderado em 06/02, sem mudar o hotel. Nenhuma mesa reservada. Em 08/02, confirmar café antecipado ou opção para levar por causa do voo de 07h30; disponibilidade não confirmada.",
+      "mealSuggestions": [
+        {
+          "attractionId": "zurich-swiss-chuchi",
+          "name": "Swiss Chuchi",
+          "why": "Escolher UMA das duas casas, no centro, para comemorar o aniversário de Léa e 11 anos de casamento.",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Swiss%20Chuchi%2C%20Rosengasse%2010%20/%20Hirschenplatz%2C%20centro%20hist%C3%B3rico%2C%20Z%C3%BCrich",
+          "hotelDirectionsUrl": "https://www.google.com/maps/dir/?api=1&origin=ibis+Styles+Zurich+City+Center%2C+Stampfenbachstrasse+60+-+8006+ZURICH+-+Switzerland&destination=Swiss+Chuchi%2C+Rosengasse+10+%2F+Hirschenplatz%2C+centro+hist%C3%B3rico%2C+Z%C3%BCrich&travelmode=walking",
+          "sourceUrls": [
+            "https://hotel-adler.ch/en/swiss-chuchi-restaurant/",
+            "https://hotel-adler.ch/wp-content/uploads/2026/11/Menukarte_Winter.pdf"
+          ],
+          "note": "Sugestão opcional para almoço, jantar ou pausa; conferir abertura e menu. Café da manhã permanece no hotel."
+        },
+        {
+          "attractionId": "zurich-dezaley",
+          "name": "Le Dézaley",
+          "why": "Escolher UMA das duas casas, no centro, para comemorar o aniversário de Léa e 11 anos de casamento.",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Le%20D%C3%A9zaley%2C%20R%C3%B6mergasse%209%2C%20junto%20ao%20Grossm%C3%BCnster%2C%20centro%20hist%C3%B3rico%2C%20Z%C3%BCrich",
+          "hotelDirectionsUrl": "https://www.google.com/maps/dir/?api=1&origin=ibis+Styles+Zurich+City+Center%2C+Stampfenbachstrasse+60+-+8006+ZURICH+-+Switzerland&destination=Le+D%C3%A9zaley%2C+R%C3%B6mergasse+9%2C+junto+ao+Grossm%C3%BCnster%2C+centro+hist%C3%B3rico%2C+Z%C3%BCrich&travelmode=walking",
+          "sourceUrls": [
+            "https://le-dezaley.ch/",
+            "https://le-dezaley.ch/english/menu-en",
+            "https://le-dezaley.ch/english/Wine",
+            "https://le-dezaley.ch/uploads/TagMenue/Saisongetraenke.pdf"
+          ],
+          "note": "Sugestão opcional para almoço, jantar ou pausa; conferir abertura e menu. Café da manhã permanece no hotel."
+        }
+      ]
+    }
+  ],
+  "days": [
+    {
+      "date": "2027-01-12",
+      "cityId": "madrid",
+      "kind": "transfer",
+      "label": "Voo de ida: Recife → Madri",
+      "mainIds": [],
+      "optionalIds": [],
+      "note": "Dia de viagem, sem passeio ou treino previsto. Chegada à Europa no dia seguinte.",
+      "transport": [
+        {
+          "date": "2027-01-12",
+          "arrival_date": "2027-01-13",
+          "route": "Recife → Madrid",
+          "mode": "flight",
+          "operator": "Iberia",
+          "service": "IB0142",
+          "departure": "22:55",
+          "arrival": "11:00",
+          "origin": "REC",
+          "destination": "MAD",
+          "arrival_terminal": "4S",
+          "duration_confirmed": "8h05",
+          "id": "transport-01",
+          "timesAreLocal": true,
+          "sourceUrls": [],
+          "sourceNote": "Horários conferidos nos bilhetes em arquivo privado; documentos e identificadores pessoais não publicados.",
+          "note": "Saída de Recife em 12/01 e chegada a Madri em 13/01. A chegada indicada no bilhete é ao terminal T4S; horários locais."
+        }
+      ],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "comment": null
+      }
+    },
+    {
+      "date": "2027-01-13",
+      "cityId": "madrid",
+      "kind": "arrival",
+      "label": "Chegada a Madri e descanso",
+      "mainIds": [],
+      "optionalIds": [],
+      "note": "Chegada do voo às 11h locais. Deslocar ao hotel e descansar; saída espontânea só se houver disposição. Quarto disponível conforme política do hotel.",
+      "transport": [],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "comment": null
+      }
+    },
+    {
+      "date": "2027-01-14",
+      "cityId": "madrid",
+      "kind": "free",
+      "label": "Prado, se houver vontade de museu",
+      "mainIds": [
+        "madrid-prado"
+      ],
+      "optionalIds": [
+        "madrid-retiro"
+      ],
+      "note": "Sugestão remanejável. Se escolherem o museu, deixar apenas esse ingresso com horário; Retiro só como caminhada curta opcional.",
+      "transport": [],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "comment": null
+      },
+      "runningId": "run-2027-01-14"
+    },
+    {
+      "date": "2027-01-15",
+      "cityId": "madrid",
+      "kind": "free",
+      "label": "Letras e centro histórico sem pressa",
+      "mainIds": [
+        "madrid-centro-letras"
+      ],
+      "optionalIds": [
+        "madrid-palacio"
+      ],
+      "note": "O Palácio é alternativa por interesse, não obrigação de somar outro ingresso. Almoço e pausas por conta da vontade.",
+      "transport": [],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "comment": null
+      }
+    },
+    {
+      "date": "2027-01-16",
+      "cityId": "madrid",
+      "kind": "free",
+      "label": "Retiro e tempo livre",
+      "mainIds": [
+        "madrid-retiro"
+      ],
+      "optionalIds": [],
+      "note": "Voltar a um lugar favorito ou descansar também vale. Treino e passeio pelo parque podem virar uma única saída leve, sem duplicar esforço.",
+      "transport": [],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "comment": null
+      },
+      "runningId": "run-2027-01-16"
+    },
+    {
+      "date": "2027-01-17",
+      "cityId": "london",
+      "kind": "transfer",
+      "label": "Madri → Londres",
+      "mainIds": [],
+      "optionalIds": [],
+      "note": "Checkout em Madri; voo e chegada ao hotel de Londres. Sem passeio programado. Todos os horários são locais; Londres tem uma hora a menos que Madri.",
+      "transport": [
+        {
+          "date": "2027-01-17",
+          "arrival_date": "2027-01-17",
+          "route": "Madrid → Londres",
+          "mode": "flight",
+          "operator": "Iberia",
+          "service": "IB0721",
+          "departure": "15:50",
+          "arrival": "17:15",
+          "origin": "MAD",
+          "destination": "LHR",
+          "arrival_terminal": "5",
+          "id": "transport-02",
+          "timesAreLocal": true,
+          "sourceUrls": [],
+          "sourceNote": "Horários conferidos nos bilhetes em arquivo privado; documentos e identificadores pessoais não publicados.",
+          "note": "Voo Madri–London Heathrow; chegada indicada ao terminal 5. Londres está uma hora atrás de Madri; horários exibidos já são locais."
+        }
+      ],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "comment": null
+      },
+      "originCityId": "madrid"
+    },
+    {
+      "date": "2027-01-18",
+      "cityId": "london",
+      "kind": "free",
+      "label": "South Bank, perto da base",
+      "mainIds": [
+        "london-southbank"
+      ],
+      "optionalIds": [],
+      "note": "Um trecho de margem é suficiente. Pausas e retorno ao hotel livres; não há atração paga obrigatória.",
+      "transport": [],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "comment": null
+      }
+    },
+    {
+      "date": "2027-01-19",
+      "cityId": "london",
+      "kind": "free",
+      "label": "Westminster por fora",
+      "mainIds": [
+        "london-westminster"
+      ],
+      "optionalIds": [],
+      "note": "Chegar de transporte se preferirem e caminhar apenas no setor. Corrida opcional não deve pressionar café da manhã nem passeio.",
+      "transport": [],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "comment": null
+      },
+      "runningId": "run-2027-01-19"
+    },
+    {
+      "date": "2027-01-20",
+      "cityId": "london",
+      "kind": "free",
+      "label": "British Museum como opção coberta",
+      "mainIds": [
+        "london-british-museum"
+      ],
+      "optionalIds": [],
+      "note": "Escolher poucas salas. Se não houver interesse, trocar por bairro ou descanso sem necessidade de compensar.",
+      "transport": [],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "comment": null
+      }
+    },
+    {
+      "date": "2027-01-21",
+      "cityId": "london",
+      "kind": "free",
+      "label": "Covent Garden ou um dia mais livre",
+      "mainIds": [],
+      "optionalIds": [
+        "london-covent-garden"
+      ],
+      "note": "Sem obrigação de compras, teatro ou almoço marcado. Pode ser o dia de repetir o passeio favorito.",
+      "transport": [],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "comment": null
+      },
+      "runningId": "run-2027-01-21"
+    },
+    {
+      "date": "2027-01-22",
+      "cityId": "london",
+      "kind": "free",
+      "label": "Bankside e Borough com pausas",
+      "mainIds": [
+        "london-bankside-borough"
+      ],
+      "optionalIds": [],
+      "note": "Almoço no mercado é opção, não consumo obrigatório. Reservar tempo para organizar as malas sem pressa.",
+      "transport": [],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "comment": null
+      }
+    },
+    {
+      "date": "2027-01-23",
+      "cityId": "brussels",
+      "kind": "transfer",
+      "label": "Londres → Bruxelas de Eurostar",
+      "mainIds": [],
+      "optionalIds": [],
+      "note": "Checkout em Londres e trem para Bruxelas. Bilhete pede chegada a St Pancras às 12h04; partida 13h04 de Londres e chegada 16h06 em Bruxelas, horários locais. Treino só com folga real; pode pular.",
+      "transport": [
+        {
+          "date": "2027-01-23",
+          "arrival_date": "2027-01-23",
+          "route": "Londres → Bruxelas",
+          "mode": "train",
+          "operator": "Eurostar",
+          "service": "9132",
+          "departure": "13:04",
+          "arrival": "16:06",
+          "origin": "London St Pancras Int'l",
+          "destination": "Brussels Midi / Zuid",
+          "duration_confirmed": "2h02, direto (horários locais de fusos diferentes)",
+          "id": "transport-03",
+          "timesAreLocal": true,
+          "sourceUrls": [],
+          "sourceNote": "Horários conferidos nos bilhetes em arquivo privado; documentos e identificadores pessoais não publicados.",
+          "recommendedStationArrival": "12:04",
+          "note": "London St Pancras International → Brussels Midi/Zuid. O bilhete pede chegada à estação às 12h04; a partida é 13h04. Horários locais de fusos diferentes."
+        }
+      ],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "comment": null
+      },
+      "runningId": "run-2027-01-23",
+      "originCityId": "london"
+    },
+    {
+      "date": "2027-01-24",
+      "cityId": "brussels",
+      "kind": "free",
+      "label": "Centro de Bruxelas a pé",
+      "mainIds": [
+        "brussels-centro"
+      ],
+      "optionalIds": [
+        "brussels-bouillon"
+      ],
+      "note": "Circuito compacto desde o hotel; escolher pausas sem roteiro de compras obrigatório.",
+      "transport": [],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "comment": null
+      }
+    },
+    {
+      "date": "2027-01-25",
+      "cityId": "brussels",
+      "kind": "free",
+      "label": "Escolha livre: Bruxelas ou Bruges",
+      "mainIds": [],
+      "optionalIds": [
+        "brussels-sablon",
+        "brussels-bruges",
+        "brussels-bouillon"
+      ],
+      "note": "Escolher uma alternativa principal: continuar Bruxelas ou dedicar o dia a Bruges, sem Gante. Frio/chuva persistentes favorecem ficar na cidade.",
+      "transport": [],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "comment": null
+      }
+    },
+    {
+      "date": "2027-01-26",
+      "cityId": "paris",
+      "kind": "transfer",
+      "label": "Bruxelas → Paris de Eurostar",
+      "mainIds": [],
+      "optionalIds": [],
+      "note": "Checkout em Bruxelas; o bilhete pede chegada a Midi às 12h53, partida 13h13 e chegada a Gare du Nord 14h42. Hotel e descanso em Paris; sem passeio programado. Corrida curta apenas com folga.",
+      "transport": [
+        {
+          "date": "2027-01-26",
+          "arrival_date": "2027-01-26",
+          "route": "Bruxelas → Paris",
+          "mode": "train",
+          "operator": "Eurostar",
+          "service": "9440",
+          "departure": "13:13",
+          "arrival": "14:42",
+          "origin": "Brussels Midi / Zuid",
+          "destination": "Paris Gare du Nord",
+          "duration_confirmed": "1h29, direto",
+          "id": "transport-04",
+          "timesAreLocal": true,
+          "sourceUrls": [],
+          "sourceNote": "Horários conferidos nos bilhetes em arquivo privado; documentos e identificadores pessoais não publicados.",
+          "recommendedStationArrival": "12:53",
+          "note": "Brussels Midi/Zuid → Paris Gare du Nord. O bilhete pede chegada à estação às 12h53; a partida é 13h13."
+        }
+      ],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "comment": null
+      },
+      "runningId": "run-2027-01-26",
+      "originCityId": "brussels"
+    },
+    {
+      "date": "2027-01-27",
+      "cityId": "paris",
+      "kind": "free",
+      "label": "Marais desde Bastille",
+      "mainIds": [
+        "paris-marais"
+      ],
+      "optionalIds": [
+        "paris-carnavalet",
+        "paris-bouillon"
+      ],
+      "note": "Começar perto do hotel. Carnavalet é alternativa coberta gratuita; refeição no Bouillon só se estiverem na área e quiserem.",
+      "transport": [],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "comment": null
+      }
+    },
+    {
+      "date": "2027-01-28",
+      "cityId": "paris",
+      "kind": "free",
+      "label": "Ilhas, Notre-Dame e Sena",
+      "mainIds": [
+        "paris-notredame-seine"
+      ],
+      "optionalIds": [],
+      "note": "Dividir em trechos e pausas. Catedral gratuita; não há obrigação de reservar ou subir torres.",
+      "transport": [],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "comment": null
+      },
+      "runningId": "run-2027-01-28"
+    },
+    {
+      "date": "2027-01-29",
+      "cityId": "paris",
+      "kind": "free",
+      "label": "Um museu escolhido, sem dupla visita",
+      "mainIds": [
+        "paris-louvre"
+      ],
+      "optionalIds": [
+        "paris-orsay"
+      ],
+      "note": "Louvre é a sugestão inicial; Orsay SUBSTITUI Louvre se preferirem. Não reservar os dois no mesmo dia. Data pode mudar conforme disponibilidade e disposição.",
+      "transport": [],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "comment": null
+      }
+    },
+    {
+      "date": "2027-01-30",
+      "cityId": "paris",
+      "kind": "free",
+      "label": "Vista clássica de Paris por fora",
+      "mainIds": [
+        "paris-eiffel-exterior"
+      ],
+      "optionalIds": [
+        "paris-montmartre"
+      ],
+      "note": "Montmartre é alternativa, não segundo setor obrigatório. Usar transporte entre bairros; treino não precisa ser longo.",
+      "transport": [],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "comment": null
+      },
+      "runningId": "run-2027-01-30"
+    },
+    {
+      "date": "2027-01-31",
+      "cityId": "paris",
+      "kind": "free",
+      "label": "Dia aberto: Paris ou Versailles",
+      "mainIds": [],
+      "optionalIds": [
+        "paris-versailles",
+        "paris-carnavalet",
+        "paris-portuguese-walk"
+      ],
+      "note": "Versailles é opcional e pode trocar de data entre 27–31/01 conforme previsão/ingresso. Se escolhido, dedicar o dia ao bate-volta sem outra atração com horário. Carnavalet ou passeio de bairro são alternativas; não acumular. Preparar saída cedo do dia seguinte.",
+      "transport": [],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "comment": null
+      }
+    },
+    {
+      "date": "2027-02-01",
+      "cityId": "berlin",
+      "kind": "transfer",
+      "label": "Paris → Berlim, voo cedo",
+      "mainIds": [],
+      "optionalIds": [],
+      "note": "Voo às 08h45 de CDG. Confirmar com o hotel café antecipado ou opção para levar; disponibilidade não confirmada. Checkout e deslocamento com folga; Berlim livre para chegada e descanso.",
+      "transport": [
+        {
+          "date": "2027-02-01",
+          "arrival_date": "2027-02-01",
+          "route": "Paris → Berlim",
+          "mode": "flight",
+          "operator": "easyJet",
+          "service": "EJU5148",
+          "departure": "08:45",
+          "arrival": "10:35",
+          "origin": "CDG",
+          "destination": "BER",
+          "departure_terminal": "2D",
+          "arrival_terminal": "1",
+          "id": "transport-05",
+          "timesAreLocal": true,
+          "sourceUrls": [],
+          "sourceNote": "Horários conferidos nos bilhetes em arquivo privado; documentos e identificadores pessoais não publicados.",
+          "note": "Paris Charles de Gaulle (CDG), terminal 2D → Berlin Brandenburg (BER), terminal 1. Voo às 08h45; planejar o traslado cedo com folga. Confirmar café antecipado ou para levar no hotel, sem disponibilidade garantida."
+        }
+      ],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "comment": null
+      },
+      "originCityId": "paris"
+    },
+    {
+      "date": "2027-02-02",
+      "cityId": "berlin",
+      "kind": "free",
+      "label": "Memorial do Muro na Bernauer Straße",
+      "mainIds": [
+        "berlin-wall-bernauer"
+      ],
+      "optionalIds": [],
+      "note": "Visita escolhida da área externa, sem obrigação de percorrer tudo. Treino da Spree é separado e opcional; não substitui descanso.",
+      "transport": [],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "comment": null
+      },
+      "runningId": "run-2027-02-02"
+    },
+    {
+      "date": "2027-02-03",
+      "cityId": "berlin",
+      "kind": "free",
+      "label": "Brandemburgo ou história em ambiente coberto",
+      "mainIds": [
+        "berlin-brandenburg"
+      ],
+      "optionalIds": [
+        "berlin-topography"
+      ],
+      "note": "Topografia do Terror é alternativa/próximo foco, conforme interesse e tempo; não há obrigação de fazer tudo. Pérgamo principal fica de fora por fechamento.",
+      "transport": [],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "comment": null
+      }
+    },
+    {
+      "date": "2027-02-04",
+      "cityId": "zurich",
+      "kind": "transfer",
+      "label": "Berlim → Zurique",
+      "mainIds": [],
+      "optionalIds": [],
+      "note": "Checkout em Berlim, voo 12h10–13h35 e chegada ao hotel de Zurique. Sem passeio programado. Treino só se houver claridade e folga; pular é uma opção simples.",
+      "transport": [
+        {
+          "date": "2027-02-04",
+          "arrival_date": "2027-02-04",
+          "route": "Berlim → Zurique",
+          "mode": "flight",
+          "operator": "Eurowings; operado por Eurowings Europe(E6)",
+          "service": "EW8764",
+          "departure": "12:10",
+          "arrival": "13:35",
+          "origin": "BER",
+          "destination": "ZRH",
+          "id": "transport-06",
+          "timesAreLocal": true,
+          "sourceUrls": [],
+          "sourceNote": "Horários conferidos nos bilhetes em arquivo privado; documentos e identificadores pessoais não publicados.",
+          "note": "Berlin Brandenburg (BER) → Zurich (ZRH). Priorizar checkout e deslocamento sem passeio programado antes ou depois."
+        }
+      ],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "comment": null
+      },
+      "runningId": "run-2027-02-04",
+      "originCityId": "berlin"
+    },
+    {
+      "date": "2027-02-05",
+      "cityId": "zurich",
+      "kind": "free",
+      "label": "Rigi se o tempo e a tarifa ajudarem",
+      "mainIds": [
+        "zurich-rigi"
+      ],
+      "optionalIds": [
+        "zurich-oldtown",
+        "zurich-uetliberg",
+        "zurich-titlis"
+      ],
+      "note": "Escolher apenas uma saída de montanha. Trocar Rigi para 07/02 se a previsão for melhor e usar hoje o centro. Não reservar trem promocional sem aceitar a menor flexibilidade.",
+      "transport": [],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "comment": null
+      }
+    },
+    {
+      "date": "2027-02-06",
+      "cityId": "zurich",
+      "kind": "celebration",
+      "label": "Aniversário de Léa e 11 anos de casamento",
+      "mainIds": [],
+      "optionalIds": [
+        "zurich-swiss-chuchi",
+        "zurich-dezaley"
+      ],
+      "note": "Dia preservado para comemorar, sem bate-volta de montanha. Treino curto junto ao lago só se quiserem. Escolher um jantar de preço moderado; nenhuma mesa reservada.",
+      "transport": [],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "comment": null
+      },
+      "runningId": "run-2027-02-06"
+    },
+    {
+      "date": "2027-02-07",
+      "cityId": "zurich",
+      "kind": "free",
+      "label": "Centro de Zurique e despedida com calma",
+      "mainIds": [
+        "zurich-oldtown"
+      ],
+      "optionalIds": [
+        "zurich-lake",
+        "zurich-rigi"
+      ],
+      "note": "Se Rigi foi remanejado para hoje, ele substitui os passeios urbanos; não repetir a montanha em dois dias. Organizar malas e saída muito cedo no dia seguinte.",
+      "transport": [],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "comment": null
+      }
+    },
+    {
+      "date": "2027-02-08",
+      "cityId": "zurich",
+      "kind": "return",
+      "label": "Zurique → Madri → Recife",
+      "mainIds": [],
+      "optionalIds": [],
+      "note": "Voo de Zurique às 07h30. Confirmar café antecipado/para levar no hotel, sem garantia de disponibilidade. Conexão em Madri e chegada ao Recife; sem passeio programado.",
+      "transport": [
+        {
+          "date": "2027-02-08",
+          "arrival_date": "2027-02-08",
+          "route": "Zurique → Madrid",
+          "mode": "flight",
+          "operator": "Iberia",
+          "service": "IB0634",
+          "departure": "07:30",
+          "arrival": "09:55",
+          "origin": "ZRH",
+          "destination": "MAD",
+          "arrival_terminal": "4",
+          "id": "transport-07",
+          "timesAreLocal": true,
+          "sourceUrls": [],
+          "sourceNote": "Horários conferidos nos bilhetes em arquivo privado; documentos e identificadores pessoais não publicados.",
+          "note": "Zurich (ZRH) → Madri (MAD), chegada indicada ao T4. Voo às 07h30; combinar a saída cedo do hotel e confirmar café antecipado/para levar, sem garantia."
+        },
+        {
+          "date": "2027-02-08",
+          "arrival_date": "2027-02-08",
+          "route": "Madrid → Recife",
+          "mode": "flight",
+          "operator": "Iberia",
+          "service": "IB0139",
+          "departure": "12:05",
+          "arrival": "16:45",
+          "origin": "MAD",
+          "destination": "REC",
+          "departure_terminal": "4S",
+          "id": "transport-08",
+          "timesAreLocal": true,
+          "sourceUrls": [],
+          "sourceNote": "Horários conferidos nos bilhetes em arquivo privado; documentos e identificadores pessoais não publicados.",
+          "note": "Conexão confirmada em Madri de 2h10, chegada no T4 e partida para Recife no T4S. Seguir sinalização e conferir portão no dia; sem passeio na conexão."
+        }
+      ],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "comment": null
+      }
+    }
+  ],
+  "attractions": [
+    {
+      "id": "madrid-prado",
+      "cityId": "madrid",
+      "title": "Museu do Prado: visita selecionada",
+      "category": "museum",
+      "recommendationInitial": "vale",
+      "suggestedDuration": "2–3 horas, com pausas",
+      "why": "Próximo do hotel e boa opção coberta; escolher as salas de maior interesse.",
+      "winter": "Alternativa confortável em dia frio; não precisa visitar o museu inteiro.",
+      "approxCost": {
+        "currency": "EUR",
+        "perCouple": 30,
+        "kind": "reference"
+      },
+      "costNote": "Referência atual de €15 por adulto; confirmar a tarifa para janeiro de 2027.",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Museo%20Nacional%20del%20Prado%2C%20Madrid",
+      "hotelDirectionsUrl": "https://www.google.com/maps/dir/?api=1&origin=Mercure+Madrid+Centro%2C+Calle+Lope+De+Vega+49+-+28014+MADRID+-+Spain&destination=Museo+Nacional+del+Prado%2C+Madrid&travelmode=walking",
+      "requiresBooking": true,
+      "bookingNote": "Se escolhido, reservar o ingresso oficial; deixar este como único compromisso com horário no dia.",
+      "sourceUrls": [
+        "https://www.madrid.es/portales/munimadrid/es/Gestion/Museo-del-Prado/?vgnextchannel=888d566813946010VgnVCM100000dc0ca8c0RCRD&vgnextfmt=default&vgnextoid=060079262ef5d010VgnVCM1000000b205a0aRCRD",
+        "https://entradas.museodelprado.es/"
+      ],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "comment": null
+      }
+    },
+    {
+      "id": "madrid-centro-letras",
+      "cityId": "madrid",
+      "title": "Barrio de las Letras e centro histórico",
+      "category": "walk",
+      "recommendationInitial": "vale",
+      "suggestedDuration": "2–4 horas, divisíveis",
+      "why": "Caminhada desde a área do hotel por Letras, Puerta del Sol e Plaza Mayor, com pausa para almoço.",
+      "winter": "Escolher as horas de claridade e encurtar se houver chuva, vento ou piso escorregadio.",
+      "approxCost": {
+        "currency": "EUR",
+        "perCouple": 0,
+        "kind": "free"
+      },
+      "costNote": "",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Plaza%20de%20Santa%20Ana%2C%20Madrid",
+      "hotelDirectionsUrl": "https://www.google.com/maps/dir/?api=1&origin=Mercure+Madrid+Centro%2C+Calle+Lope+De+Vega+49+-+28014+MADRID+-+Spain&destination=Plaza+de+Santa+Ana%2C+Madrid&travelmode=walking",
+      "requiresBooking": false,
+      "bookingNote": "",
+      "sourceUrls": [
+        "https://www.spain.info/es/lugares-interes/barrio-las-letras/"
+      ],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "comment": null
+      }
+    },
+    {
+      "id": "madrid-retiro",
+      "cityId": "madrid",
+      "title": "Retiro pelas avenidas principais",
+      "category": "walk",
+      "recommendationInitial": "vale",
+      "suggestedDuration": "1–2 horas, ou menos",
+      "why": "Passeio ao ar livre próximo ao Prado; bancos e caminhos permitem voltar quando quiser.",
+      "winter": "Conferir portões e alertas de vento. Não insistir em trecho com geada.",
+      "approxCost": {
+        "currency": "EUR",
+        "perCouple": 0,
+        "kind": "free"
+      },
+      "costNote": "",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Puerta%20de%20Felipe%20IV%2C%20Parque%20de%20El%20Retiro%2C%20Madrid",
+      "hotelDirectionsUrl": "https://www.google.com/maps/dir/?api=1&origin=Mercure+Madrid+Centro%2C+Calle+Lope+De+Vega+49+-+28014+MADRID+-+Spain&destination=Puerta+de+Felipe+IV%2C+Parque+de+El+Retiro%2C+Madrid&travelmode=walking",
+      "requiresBooking": false,
+      "bookingNote": "",
+      "sourceUrls": [
+        "https://www.madrid.es/portales/munimadrid/es/Inicio/El-Ayuntamiento/Normativa/Jardines-de-El-Buen-Retiro/?vgnextchannel=f5b4e3ad92eb8010VgnVCM100000dc0ca8c0RCRD&vgnextfmt=default&vgnextoid=499561945d9ec210VgnVCM2000000c205a0aRCRD"
+      ],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "comment": null
+      }
+    },
+    {
+      "id": "madrid-palacio",
+      "cityId": "madrid",
+      "title": "Interior do Palácio Real: alternativa",
+      "category": "museum",
+      "recommendationInitial": "talvez",
+      "suggestedDuration": "1h30–2h30",
+      "why": "Escolher se a história da monarquia interessar mais que outro museu; não precisa acumular Prado e Palácio no mesmo dia.",
+      "winter": "Visita coberta; conferir atos oficiais e alterações de acesso.",
+      "approxCost": {
+        "currency": "EUR",
+        "perCouple": null,
+        "kind": "reference"
+      },
+      "costNote": "Ingresso não cotado para as datas. Há regras específicas de gratuidade para ibero-americanos em certas tardes; não presumir encaixe nem disponibilidade.",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Palacio%20Real%20de%20Madrid%2C%20Calle%20Bail%C3%A9n%2C%20Madrid",
+      "hotelDirectionsUrl": "https://www.google.com/maps/dir/?api=1&origin=Mercure+Madrid+Centro%2C+Calle+Lope+De+Vega+49+-+28014+MADRID+-+Spain&destination=Palacio+Real+de+Madrid%2C+Calle+Bail%C3%A9n%2C+Madrid&travelmode=walking",
+      "requiresBooking": true,
+      "bookingNote": "Compra antecipada recomendada pelo Patrimonio Nacional; escolher antes de organizar o restante do dia.",
+      "sourceUrls": [
+        "https://www.patrimonionacional.es/visita/palacio-real-de-madrid",
+        "https://tickets.patrimonionacional.es/es/tickets/palacio-real-de-madrid"
+      ],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "comment": null
+      }
+    },
+    {
+      "id": "london-southbank",
+      "cityId": "london",
+      "title": "South Bank: passeio pela margem do Tâmisa",
+      "category": "walk",
+      "recommendationInitial": "vale",
+      "suggestedDuration": "2–3 horas, com paradas",
+      "why": "A partir de Blackfriars, caminhar para oeste pela margem, sem compromisso de completar toda a área.",
+      "winter": "Escolher as horas de claridade e encurtar se houver chuva, vento ou piso escorregadio.",
+      "approxCost": {
+        "currency": "GBP",
+        "perCouple": 0,
+        "kind": "free"
+      },
+      "costNote": "",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Southbank%20Centre%2C%20London",
+      "hotelDirectionsUrl": "https://www.google.com/maps/dir/?api=1&origin=ibis+London+Blackfriars%2C+49+Blackfriars+road+-+SE1+8NZ+LONDON+-+United+Kingdom&destination=Southbank+Centre%2C+London&travelmode=walking",
+      "requiresBooking": false,
+      "bookingNote": "",
+      "sourceUrls": [
+        "https://www.visitlondon.com/things-to-do/london-areas/south-bank"
+      ],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "comment": null
+      }
+    },
+    {
+      "id": "london-westminster",
+      "cityId": "london",
+      "title": "Westminster por fora: Big Ben e Parlamento",
+      "category": "walk",
+      "recommendationInitial": "vale",
+      "suggestedDuration": "1–2h30, flexíveis",
+      "why": "Conhecer o setor clássico sem comprar vários ingressos; chegar de transporte se preferirem poupar caminhada.",
+      "winter": "Margem e praças podem ser ventosas; escolher um trecho curto.",
+      "approxCost": {
+        "currency": "GBP",
+        "perCouple": 0,
+        "kind": "free"
+      },
+      "costNote": "",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Parliament%20Square%2C%20Westminster%2C%20London",
+      "hotelDirectionsUrl": "https://www.google.com/maps/dir/?api=1&origin=ibis+London+Blackfriars%2C+49+Blackfriars+road+-+SE1+8NZ+LONDON+-+United+Kingdom&destination=Parliament+Square%2C+Westminster%2C+London&travelmode=walking",
+      "requiresBooking": false,
+      "bookingNote": "",
+      "sourceUrls": [
+        "https://www.visitlondon.com/things-to-do/london-areas/westminster"
+      ],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "comment": null
+      }
+    },
+    {
+      "id": "london-british-museum",
+      "cityId": "london",
+      "title": "British Museum: poucas salas escolhidas",
+      "category": "museum",
+      "recommendationInitial": "vale",
+      "suggestedDuration": "2–3 horas, com pausas",
+      "why": "Coleção permanente gratuita e alternativa para o tempo ruim. Não tentar ver tudo.",
+      "winter": "Passeio coberto; manter almoço e resto do dia livres.",
+      "approxCost": {
+        "currency": "GBP",
+        "perCouple": 0,
+        "kind": "free"
+      },
+      "costNote": "",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=British%20Museum%2C%20Great%20Russell%20Street%2C%20London",
+      "hotelDirectionsUrl": "https://www.google.com/maps/dir/?api=1&origin=ibis+London+Blackfriars%2C+49+Blackfriars+road+-+SE1+8NZ+LONDON+-+United+Kingdom&destination=British+Museum%2C+Great+Russell+Street%2C+London&travelmode=walking",
+      "requiresBooking": false,
+      "bookingNote": "Reserva gratuita de entrada recomendada; exposições especiais podem ter ingresso separado.",
+      "sourceUrls": [
+        "https://www.visitlondon.com/things-to-do/place/285709-british-museum?tab=ratings"
+      ],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "comment": null
+      }
+    },
+    {
+      "id": "london-covent-garden",
+      "cityId": "london",
+      "title": "Covent Garden e arredores",
+      "category": "walk",
+      "recommendationInitial": "talvez",
+      "suggestedDuration": "1h30–3h, sem obrigação de compras",
+      "why": "Um bairro para passear, ver a praça e parar se algo chamar atenção.",
+      "winter": "Mercado e passagens ajudam nas pausas; não é preciso comprar ingresso de teatro.",
+      "approxCost": {
+        "currency": "GBP",
+        "perCouple": 0,
+        "kind": "free"
+      },
+      "costNote": "",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Covent%20Garden%20Piazza%2C%20London",
+      "hotelDirectionsUrl": "https://www.google.com/maps/dir/?api=1&origin=ibis+London+Blackfriars%2C+49+Blackfriars+road+-+SE1+8NZ+LONDON+-+United+Kingdom&destination=Covent+Garden+Piazza%2C+London&travelmode=walking",
+      "requiresBooking": false,
+      "bookingNote": "",
+      "sourceUrls": [
+        "https://www.visitlondon.com/things-to-do/place/4358212-covent-garden"
+      ],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "comment": null
+      }
+    },
+    {
+      "id": "london-bankside-borough",
+      "cityId": "london",
+      "title": "Bankside e Borough Market para almoço livre",
+      "category": "walk",
+      "recommendationInitial": "vale",
+      "suggestedDuration": "2–3 horas, com almoço se quiserem",
+      "why": "Caminhar para leste desde a área do hotel e escolher algo no mercado; sem refeição ou consumo obrigatório.",
+      "winter": "Borough funciona normalmente de terça a domingo; não programado na segunda. Conferir o funcionamento na viagem.",
+      "approxCost": {
+        "currency": "GBP",
+        "perCouple": 0,
+        "kind": "free"
+      },
+      "costNote": "Passear é gratuito; comida e bebida são cobradas à parte.",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Borough%20Market%2C%20London",
+      "hotelDirectionsUrl": "https://www.google.com/maps/dir/?api=1&origin=ibis+London+Blackfriars%2C+49+Blackfriars+road+-+SE1+8NZ+LONDON+-+United+Kingdom&destination=Borough+Market%2C+London&travelmode=walking",
+      "requiresBooking": false,
+      "bookingNote": "",
+      "sourceUrls": [
+        "https://boroughmarket.org.uk/traders/the-borough-market-store/",
+        "https://www.visitlondon.com/things-to-do/london-areas/south-bank"
+      ],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "comment": null
+      }
+    },
+    {
+      "id": "brussels-centro",
+      "cityId": "brussels",
+      "title": "Grand-Place, galerias e centro antigo",
+      "category": "walk",
+      "recommendationInitial": "vale",
+      "suggestedDuration": "2–3 horas, ou dois passeios curtos",
+      "why": "Hotel muito central; galerias e Manneken Pis entram como pequenas paradas no mesmo setor.",
+      "winter": "Galerias com cobertura de vidro oferecem uma pausa do tempo ruim.",
+      "approxCost": {
+        "currency": "EUR",
+        "perCouple": 0,
+        "kind": "free"
+      },
+      "costNote": "",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Grand%20Place%2C%20Bruxelles",
+      "hotelDirectionsUrl": "https://www.google.com/maps/dir/?api=1&origin=ibis+Brussels+off+Grand+Place%2C+Grasmarkt+100%2C+Rue+du+March%C3%A9+aux+Herbes+100+-+1000+BRUSSELS+-+Belgium&destination=Grand+Place%2C+Bruxelles&travelmode=walking",
+      "requiresBooking": false,
+      "bookingNote": "",
+      "sourceUrls": [
+        "https://www.visit.brussels/en/visitors/plan-your-trip/a-legendary-stay-for-history-buffs/day-1-exploring-the-historical-centre",
+        "https://www.grsh.be/en/things-to-discover/"
+      ],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "comment": null
+      }
+    },
+    {
+      "id": "brussels-sablon",
+      "cityId": "brussels",
+      "title": "Mont des Arts e Sablon",
+      "category": "walk",
+      "recommendationInitial": "vale",
+      "suggestedDuration": "1h30–3h, com pausas",
+      "why": "Outro setor para caminhar e almoçar caso decidam permanecer em Bruxelas.",
+      "winter": "Há pequena subida e pedras; usar sapato firme e encurtar se houver gelo.",
+      "approxCost": {
+        "currency": "EUR",
+        "perCouple": 0,
+        "kind": "free"
+      },
+      "costNote": "",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mont%20des%20Arts%2C%20Bruxelles",
+      "hotelDirectionsUrl": "https://www.google.com/maps/dir/?api=1&origin=ibis+Brussels+off+Grand+Place%2C+Grasmarkt+100%2C+Rue+du+March%C3%A9+aux+Herbes+100+-+1000+BRUSSELS+-+Belgium&destination=Mont+des+Arts%2C+Bruxelles&travelmode=walking",
+      "requiresBooking": false,
+      "bookingNote": "",
+      "sourceUrls": [
+        "https://www.visit.brussels/en/visitors/plan-your-trip/a-legendary-stay-for-history-buffs/day-2-splendours-of-brussels"
+      ],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "comment": null
+      }
+    },
+    {
+      "id": "brussels-bruges",
+      "cityId": "brussels",
+      "title": "Bruges: bate-volta autônomo opcional",
+      "category": "day-trip",
+      "recommendationInitial": "talvez",
+      "suggestedDuration": "Um dia, com pausas; sem combinar Gante",
+      "why": "Trem direto a partir de Bruxelas e caminhada pelo centro medieval. Substitui o passeio do segundo dia em Bruxelas.",
+      "winter": "Escolher conforme previsão. Barco é opcional e depende da operação e do conforto no frio.",
+      "approxCost": {
+        "currency": "EUR",
+        "perCouple": null,
+        "kind": "reference"
+      },
+      "costNote": "Trem não cotado para 24/25 de janeiro; média publicada da viagem é 1h04 por sentido. Do barco, €15 vale só até 31/12/2026; preço de janeiro não confirmado.",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Markt%2C%20Brugge%2C%20Belgium",
+      "hotelDirectionsUrl": "https://www.google.com/maps/dir/?api=1&origin=ibis+Brussels+off+Grand+Place%2C+Grasmarkt+100%2C+Rue+du+March%C3%A9+aux+Herbes+100+-+1000+BRUSSELS+-+Belgium&destination=Markt%2C+Brugge%2C+Belgium&travelmode=transit",
+      "requiresBooking": false,
+      "bookingNote": "Conferir horário/obras e tarifa SNCB. Não requer empresa de turismo; não há reserva realizada.",
+      "sourceUrls": [
+        "https://www.belgiantrain.be/en/travel-info/origin-destination/brussels-bruges",
+        "https://bruskbrugge.be/en/visit/practical",
+        "https://www.visitbruges.be/en/things-to-do/sightseeing/bruges-boat"
+      ],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "comment": null
+      },
+      "choiceGroup": "brussels-second-day"
+    },
+    {
+      "id": "brussels-atomium",
+      "cityId": "brussels",
+      "title": "Atomium e Mini-Europe",
+      "category": "optional",
+      "recommendationInitial": "pular",
+      "suggestedDuration": "Meio dia ou mais",
+      "why": "Nesta estadia curta, centro e eventual Bruges atendem melhor ao ritmo e à economia; só reconsiderar por interesse específico.",
+      "winter": "Escolher as horas de claridade e encurtar se houver chuva, vento ou piso escorregadio.",
+      "approxCost": {
+        "currency": "EUR",
+        "perCouple": null,
+        "kind": "reference"
+      },
+      "costNote": "Ingressos não cotados; não incluídos como gasto obrigatório.",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Atomium%2C%20Bruxelles",
+      "hotelDirectionsUrl": "https://www.google.com/maps/dir/?api=1&origin=ibis+Brussels+off+Grand+Place%2C+Grasmarkt+100%2C+Rue+du+March%C3%A9+aux+Herbes+100+-+1000+BRUSSELS+-+Belgium&destination=Atomium%2C+Bruxelles&travelmode=walking",
+      "requiresBooking": false,
+      "bookingNote": "",
+      "sourceUrls": [
+        "https://www.visit.brussels/en/visitors/plan-your-trip/a-legendary-stay-for-history-buffs/day-1-exploring-the-historical-centre"
+      ],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "comment": null
+      }
+    },
+    {
+      "id": "brussels-bouillon",
+      "cityId": "brussels",
+      "title": "Bouillon Bruxelles: refeição informal",
+      "category": "food",
+      "recommendationInitial": "talvez",
+      "suggestedDuration": "Pausa para almoço ou jantar",
+      "why": "Perto das galerias e da Grand-Place; opção se estiverem por ali.",
+      "winter": "Alternativa coberta, sem promessa de ambiente silencioso.",
+      "approxCost": {
+        "currency": "EUR",
+        "perCouple": 31,
+        "kind": "reference"
+      },
+      "costNote": "Exemplo do cardápio: duas porções de stoemp com salsicha, €15,50 cada. Bebidas e sobremesas à parte; preço pode mudar.",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bouillon%20Bruxelles%2C%20Rue%20des%20Dominicains%207%2C%20Bruxelles",
+      "hotelDirectionsUrl": "https://www.google.com/maps/dir/?api=1&origin=ibis+Brussels+off+Grand+Place%2C+Grasmarkt+100%2C+Rue+du+March%C3%A9+aux+Herbes+100+-+1000+BRUSSELS+-+Belgium&destination=Bouillon+Bruxelles%2C+Rue+des+Dominicains+7%2C+Bruxelles&travelmode=walking",
+      "requiresBooking": false,
+      "bookingNote": "",
+      "sourceUrls": [
+        "https://bouillonbruxelles.com/fr/menu/notre-carte"
+      ],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "comment": null
+      }
+    },
+    {
+      "id": "paris-marais",
+      "cityId": "paris",
+      "title": "Place des Vosges e Marais",
+      "category": "walk",
+      "recommendationInitial": "vale",
+      "suggestedDuration": "2–3 horas, divisíveis",
+      "why": "Bairro para explorar desde Bastille, com praças e ruas pequenas; parar e voltar ao hotel quando quiser.",
+      "winter": "Escolher as horas de claridade e encurtar se houver chuva, vento ou piso escorregadio.",
+      "approxCost": {
+        "currency": "EUR",
+        "perCouple": 0,
+        "kind": "free"
+      },
+      "costNote": "",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Place%20des%20Vosges%2C%20Paris",
+      "hotelDirectionsUrl": "https://www.google.com/maps/dir/?api=1&origin=ibis+Paris+Bastille+Opera+11th%2C+15+rue+Breguet+-+75011+PARIS+-+France&destination=Place+des+Vosges%2C+Paris&travelmode=walking",
+      "requiresBooking": false,
+      "bookingNote": "",
+      "sourceUrls": [
+        "https://carnavalet.paris.fr/visiter/informations-pratiques?page=1"
+      ],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "comment": null
+      }
+    },
+    {
+      "id": "paris-notredame-seine",
+      "cityId": "paris",
+      "title": "Notre-Dame, Île Saint-Louis e Sena",
+      "category": "walk",
+      "recommendationInitial": "vale",
+      "suggestedDuration": "2–3 horas, divisíveis",
+      "why": "Caminhada por um setor clássico; a catedral pode entrar se houver vontade e acesso confortável.",
+      "winter": "Margem exposta ao vento; alternar caminhada e pausas cobertas.",
+      "approxCost": {
+        "currency": "EUR",
+        "perCouple": 0,
+        "kind": "free"
+      },
+      "costNote": "",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Cath%C3%A9drale%20Notre-Dame%20de%20Paris",
+      "hotelDirectionsUrl": "https://www.google.com/maps/dir/?api=1&origin=ibis+Paris+Bastille+Opera+11th%2C+15+rue+Breguet+-+75011+PARIS+-+France&destination=Cath%C3%A9drale+Notre-Dame+de+Paris&travelmode=walking",
+      "requiresBooking": false,
+      "bookingNote": "Interior da catedral gratuito. Reserva gratuita opcional perto da data; torres são outra atração.",
+      "sourceUrls": [
+        "https://www.notredamedeparis.fr/en/visit/reservation-free/",
+        "https://resa.notredamedeparis.fr/fr/tickets"
+      ],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "comment": null
+      }
+    },
+    {
+      "id": "paris-louvre",
+      "cityId": "paris",
+      "title": "Louvre: visita selecionada",
+      "category": "museum",
+      "recommendationInitial": "vale",
+      "suggestedDuration": "2–3 horas, sem tentar ver tudo",
+      "why": "Escolher Louvre OU Orsay como museu principal; só visitar ambos se depois desejarem.",
+      "winter": "Boa alternativa coberta; ingresso é o único compromisso com horário do dia.",
+      "approxCost": {
+        "currency": "EUR",
+        "perCouple": 64,
+        "kind": "reference"
+      },
+      "costNote": "€32 por adulto brasileiro residente fora do EEE em janeiro de 2027; €34 somente a partir de abril.",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mus%C3%A9e%20du%20Louvre%2C%20Paris",
+      "hotelDirectionsUrl": "https://www.google.com/maps/dir/?api=1&origin=ibis+Paris+Bastille+Opera+11th%2C+15+rue+Breguet+-+75011+PARIS+-+France&destination=Mus%C3%A9e+du+Louvre%2C+Paris&travelmode=walking",
+      "requiresBooking": true,
+      "bookingNote": "Reservar horário no site oficial se escolhido. Não reservar Orsay para acumular visitas no mesmo dia.",
+      "sourceUrls": [
+        "https://www.louvre.fr/visiter/horaires-tarifs",
+        "https://api-www.louvre.fr/sites/default/files/2026-12/03-Deliberation_tarifaire.pdf"
+      ],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "comment": null
+      },
+      "choiceGroup": "paris-main-museum"
+    },
+    {
+      "id": "paris-orsay",
+      "cityId": "paris",
+      "title": "Musée d’Orsay: alternativa ao Louvre",
+      "category": "museum",
+      "recommendationInitial": "vale",
+      "suggestedDuration": "2–3 horas, com pausas",
+      "why": "Alternativa menor e mais econômica; escolher pelo interesse artístico.",
+      "winter": "Opção coberta. Quinta à noite tem tarifa menor, mas não é obrigação noturna.",
+      "approxCost": {
+        "currency": "EUR",
+        "perCouple": 32,
+        "kind": "reference"
+      },
+      "costNote": "Tabela atual: dois ingressos online de €16. Presencial €14 por adulto; quinta após 18h €12 online/€10 presencial. Reconfirmar em janeiro.",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mus%C3%A9e%20d%E2%80%99Orsay%2C%20Paris",
+      "hotelDirectionsUrl": "https://www.google.com/maps/dir/?api=1&origin=ibis+Paris+Bastille+Opera+11th%2C+15+rue+Breguet+-+75011+PARIS+-+France&destination=Mus%C3%A9e+d%E2%80%99Orsay%2C+Paris&travelmode=walking",
+      "requiresBooking": true,
+      "bookingNote": "Se escolhido, substitui Louvre como compromisso principal. Gratuidade do primeiro domingo não se aplica a 31/01.",
+      "sourceUrls": [
+        "https://www.musee-orsay.fr/fr/visite/tarifs"
+      ],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "comment": null
+      },
+      "choiceGroup": "paris-main-museum"
+    },
+    {
+      "id": "paris-carnavalet",
+      "cityId": "paris",
+      "title": "Musée Carnavalet: história de Paris",
+      "category": "museum",
+      "recommendationInitial": "vale",
+      "suggestedDuration": "1–2 horas, ou menos",
+      "why": "Alternativa gratuita no Marais, conveniente para chuva e para não depender de outro ingresso.",
+      "winter": "Coleção permanente gratuita e sem reserva; temporárias podem ser pagas.",
+      "approxCost": {
+        "currency": "EUR",
+        "perCouple": 0,
+        "kind": "free"
+      },
+      "costNote": "",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mus%C3%A9e%20Carnavalet%2C%2023%20Rue%20de%20S%C3%A9vign%C3%A9%2C%20Paris",
+      "hotelDirectionsUrl": "https://www.google.com/maps/dir/?api=1&origin=ibis+Paris+Bastille+Opera+11th%2C+15+rue+Breguet+-+75011+PARIS+-+France&destination=Mus%C3%A9e+Carnavalet%2C+23+Rue+de+S%C3%A9vign%C3%A9%2C+Paris&travelmode=walking",
+      "requiresBooking": false,
+      "bookingNote": "",
+      "sourceUrls": [
+        "https://carnavalet.paris.fr/visiter/informations-pratiques?page=1"
+      ],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "comment": null
+      }
+    },
+    {
+      "id": "paris-eiffel-exterior",
+      "cityId": "paris",
+      "title": "Trocadéro e Torre Eiffel por fora",
+      "category": "walk",
+      "recommendationInitial": "vale",
+      "suggestedDuration": "1h30–3h, conforme tempo",
+      "why": "Vista clássica sem ingresso de subida. Usar metrô/Uber até o setor, em vez de cruzar Paris inteira a pé.",
+      "winter": "Escolher tempo seco e pouca ventania; não exigir permanecer ao ar livre.",
+      "approxCost": {
+        "currency": "EUR",
+        "perCouple": 0,
+        "kind": "free"
+      },
+      "costNote": "",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Place%20du%20Trocad%C3%A9ro%2C%20Paris",
+      "hotelDirectionsUrl": "https://www.google.com/maps/dir/?api=1&origin=ibis+Paris+Bastille+Opera+11th%2C+15+rue+Breguet+-+75011+PARIS+-+France&destination=Place+du+Trocad%C3%A9ro%2C+Paris&travelmode=walking",
+      "requiresBooking": false,
+      "bookingNote": "",
+      "sourceUrls": [
+        "https://parisjetaime.com/eng/article/the-essentials-a264"
+      ],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "comment": null
+      }
+    },
+    {
+      "id": "paris-montmartre",
+      "cityId": "paris",
+      "title": "Montmartre sem pressa",
+      "category": "walk",
+      "recommendationInitial": "talvez",
+      "suggestedDuration": "2–3 horas, com pausas",
+      "why": "Bairro para uma saída dedicada; opcional por envolver deslocamento e ladeiras.",
+      "winter": "Evitar insistir em degraus/pedras escorregadias.",
+      "approxCost": {
+        "currency": "EUR",
+        "perCouple": 0,
+        "kind": "free"
+      },
+      "costNote": "",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Place%20du%20Tertre%2C%20Montmartre%2C%20Paris",
+      "hotelDirectionsUrl": "https://www.google.com/maps/dir/?api=1&origin=ibis+Paris+Bastille+Opera+11th%2C+15+rue+Breguet+-+75011+PARIS+-+France&destination=Place+du+Tertre%2C+Montmartre%2C+Paris&travelmode=walking",
+      "requiresBooking": false,
+      "bookingNote": "",
+      "sourceUrls": [
+        "https://parisjetaime.com/eng/article/montmartre-village-in-paris-a728"
+      ],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "comment": null
+      }
+    },
+    {
+      "id": "paris-versailles",
+      "cityId": "paris",
+      "title": "Versailles por conta própria: Palácio",
+      "category": "day-trip",
+      "recommendationInitial": "talvez",
+      "suggestedDuration": "Dia livre para o bate-volta; sem outro compromisso distante",
+      "why": "Vale se o interior do Palácio e a Galeria dos Espelhos forem prioridade. Empresa não é necessária.",
+      "winter": "Jardins gratuitos, mas com paisagem de inverno, esculturas protegidas e sem esperar a experiência das fontes de verão.",
+      "approxCost": {
+        "currency": "EUR",
+        "perCouple": 64.4,
+        "kind": "estimate"
+      },
+      "costNote": "Casal: 2 Passeports de €27 + 4 bilhetes Métro-Train-RER de €2,60 = €64,40, sem alimentação ou suporte físico de bilhete. Nova tabela desde 19/12/2026; não usar tarifa EEE.",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ch%C3%A2teau%20de%20Versailles%2C%20Place%20d%E2%80%99Armes%2C%20Versailles",
+      "hotelDirectionsUrl": "https://www.google.com/maps/dir/?api=1&origin=ibis+Paris+Bastille+Opera+11th%2C+15+rue+Breguet+-+75011+PARIS+-+France&destination=Ch%C3%A2teau+de+Versailles%2C+Place+d%E2%80%99Armes%2C+Versailles&travelmode=transit",
+      "requiresBooking": true,
+      "bookingNote": "Palácio com horário. RER C até Versailles Château–Rive Gauche e cerca de 10 min a pé. Verificar obras. Data remanejável entre os dias de Paris; se escolherem, não acumular outro ingresso no dia.",
+      "sourceUrls": [
+        "https://www.chateauversailles.fr/tarification",
+        "https://en.chateauversailles.fr/plan-your-visit/practical-information",
+        "https://www.iledefrance-mobilites.fr/tarifs-titres-de-transport-en-commun",
+        "https://www.ratp.fr/titres-et-tarifs/ticket-metro-train-rer"
+      ],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "comment": null
+      },
+      "choiceGroup": "paris-open-day"
+    },
+    {
+      "id": "paris-bouillon",
+      "cityId": "paris",
+      "title": "Bouillon République: refeição informal",
+      "category": "food",
+      "recommendationInitial": "talvez",
+      "suggestedDuration": "Pausa para almoço ou jantar",
+      "why": "Opção se estiverem no norte do Marais/République, sem atravessar a cidade só para comer.",
+      "winter": "Restaurante movimentado; se houver fila desconfortável, escolher outro por perto.",
+      "approxCost": {
+        "currency": "EUR",
+        "perCouple": 24.8,
+        "kind": "reference"
+      },
+      "costNote": "Exemplo: dois boeufs bourguignons de €12,40 no menu de outono de 2026. Bebidas e sobremesas à parte; confirmar valores em janeiro.",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bouillon%20R%C3%A9publique%2C%2039%20Boulevard%20du%20Temple%2C%20Paris",
+      "hotelDirectionsUrl": "https://www.google.com/maps/dir/?api=1&origin=ibis+Paris+Bastille+Opera+11th%2C+15+rue+Breguet+-+75011+PARIS+-+France&destination=Bouillon+R%C3%A9publique%2C+39+Boulevard+du+Temple%2C+Paris&travelmode=walking",
+      "requiresBooking": false,
+      "bookingNote": "",
+      "sourceUrls": [
+        "https://bouillonlesite.com/bouillon-republique",
+        "https://bouillonlesite.com/cartes/republique.html"
+      ],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "comment": null
+      }
+    },
+    {
+      "id": "paris-portuguese-walk",
+      "cityId": "paris",
+      "title": "Passeio de bairro em português: Meia-Noite em Paris",
+      "category": "guided",
+      "recommendationInitial": "talvez",
+      "suggestedDuration": "Cerca de 2 horas",
+      "why": "Apenas se quiserem uma apresentação guiada em português; não é necessário contratar vários tours.",
+      "winter": "Grupo de até oito pessoas, com saídas fixas. Só escolher se o horário combinar com o ritmo.",
+      "approxCost": {
+        "currency": "BRL",
+        "perCouple": 654,
+        "kind": "reference"
+      },
+      "costNote": "Preço publicado R$327 por pessoa, R$654/casal. NÃO é preço de Versailles. Privativo sob consulta; não converter para euros sem cotação.",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Place%20des%20Vosges%2C%20Paris",
+      "hotelDirectionsUrl": "https://www.google.com/maps/dir/?api=1&origin=ibis+Paris+Bastille+Opera+11th%2C+15+rue+Breguet+-+75011+PARIS+-+France&destination=Place+des+Vosges%2C+Paris&travelmode=walking",
+      "requiresBooking": true,
+      "bookingNote": "Nenhum passeio reservado. Verificar disponibilidade, ponto de encontro e condições antes de contratar. O mapa é somente referência do bairro; o ponto de encontro depende do produto confirmado.",
+      "sourceUrls": [
+        "https://meianoiteemparis.com.br/passeio/passeios-a-pe-em-portugues-pelos-bairros-de-paris",
+        "https://meianoiteemparis.com.br/termos-uso",
+        "https://www.conexaoparis.com.br/cupons/"
+      ],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "comment": null
+      }
+    },
+    {
+      "id": "berlin-wall-bernauer",
+      "cityId": "berlin",
+      "title": "Memorial do Muro na Bernauer Straße: área externa",
+      "category": "walk",
+      "recommendationInitial": "vale",
+      "suggestedDuration": "1h30–3h, com pausas",
+      "why": "História do Muro em um setor próximo à base; visita externa selecionada.",
+      "winter": "Área externa pode ser fria e ventosa. Conferir horários/condições dos espaços cobertos separadamente.",
+      "approxCost": {
+        "currency": "EUR",
+        "perCouple": 0,
+        "kind": "free"
+      },
+      "costNote": "Referência de custo para a área externa; não presume gratuidade de toda visita interna.",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Gedenkst%C3%A4tte%20Berliner%20Mauer%2C%20Bernauer%20Stra%C3%9Fe%20111%2C%20Berlin",
+      "hotelDirectionsUrl": "https://www.google.com/maps/dir/?api=1&origin=Mercure+Hotel+Berlin+City%2C+Invalidenstrasse+38+-+10115+BERLIN+-+Germany&destination=Gedenkst%C3%A4tte+Berliner+Mauer%2C+Bernauer+Stra%C3%9Fe+111%2C+Berlin&travelmode=walking",
+      "requiresBooking": false,
+      "bookingNote": "",
+      "sourceUrls": [
+        "https://www.stiftung-berliner-mauer.de/de/gedenkstaette-berliner-mauer/besuch/informationen"
+      ],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "comment": null
+      }
+    },
+    {
+      "id": "berlin-brandenburg",
+      "cityId": "berlin",
+      "title": "Portão de Brandemburgo e arredores por fora",
+      "category": "walk",
+      "recommendationInitial": "vale",
+      "suggestedDuration": "1–2 horas, flexíveis",
+      "why": "Passeio por um setor clássico de Berlim; usar transporte se preferirem e caminhar apenas nos arredores.",
+      "winter": "Escolher as horas de claridade e encurtar se houver chuva, vento ou piso escorregadio.",
+      "approxCost": {
+        "currency": "EUR",
+        "perCouple": 0,
+        "kind": "free"
+      },
+      "costNote": "",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Brandenburger%20Tor%2C%20Berlin",
+      "hotelDirectionsUrl": "https://www.google.com/maps/dir/?api=1&origin=Mercure+Hotel+Berlin+City%2C+Invalidenstrasse+38+-+10115+BERLIN+-+Germany&destination=Brandenburger+Tor%2C+Berlin&travelmode=walking",
+      "requiresBooking": false,
+      "bookingNote": "",
+      "sourceUrls": [
+        "https://www.visitberlin.de/en/brandenburg-gate"
+      ],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "comment": null
+      }
+    },
+    {
+      "id": "berlin-topography",
+      "cityId": "berlin",
+      "title": "Topografia do Terror",
+      "category": "museum",
+      "recommendationInitial": "vale",
+      "suggestedDuration": "1h30–2h30",
+      "why": "Aprofundar a história em visita coberta; alternativa ao ar livre em tempo ruim.",
+      "winter": "Pode substituir ou encurtar a caminhada de Brandemburgo, sem obrigar a fazer tudo.",
+      "approxCost": {
+        "currency": "EUR",
+        "perCouple": 0,
+        "kind": "free"
+      },
+      "costNote": "",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Topographie%20des%20Terrors%2C%20Niederkirchnerstra%C3%9Fe%208%2C%20Berlin",
+      "hotelDirectionsUrl": "https://www.google.com/maps/dir/?api=1&origin=Mercure+Hotel+Berlin+City%2C+Invalidenstrasse+38+-+10115+BERLIN+-+Germany&destination=Topographie+des+Terrors%2C+Niederkirchnerstra%C3%9Fe+8%2C+Berlin&travelmode=walking",
+      "requiresBooking": false,
+      "bookingNote": "Visita individual gratuita e sem agendamento conforme FAQ atual.",
+      "sourceUrls": [
+        "https://www.topographie.de/en/your-visit/faq"
+      ],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "comment": null
+      }
+    },
+    {
+      "id": "berlin-pergamon",
+      "cityId": "berlin",
+      "title": "Museu de Pérgamo: prédio principal",
+      "category": "closed",
+      "recommendationInitial": "pular",
+      "suggestedDuration": "Não programar nesta viagem",
+      "why": "Prédio principal ainda fechado em fevereiro; reabertura anunciada para junho de 2027. Das Panorama é outra exposição.",
+      "winter": "Não deslocar até lá esperando a reabertura já concluída.",
+      "approxCost": {
+        "currency": "EUR",
+        "perCouple": null,
+        "kind": "reference"
+      },
+      "costNote": "Não há ingresso incluído no roteiro.",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Pergamonmuseum%2C%20Berlin",
+      "hotelDirectionsUrl": "https://www.google.com/maps/dir/?api=1&origin=Mercure+Hotel+Berlin+City%2C+Invalidenstrasse+38+-+10115+BERLIN+-+Germany&destination=Pergamonmuseum%2C+Berlin&travelmode=walking",
+      "requiresBooking": false,
+      "bookingNote": "",
+      "sourceUrls": [
+        "https://www.smb.museum/en/museums-institutions/pergamonmuseum/plan-your-visit/"
+      ],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "comment": null
+      }
+    },
+    {
+      "id": "zurich-oldtown",
+      "cityId": "zurich",
+      "title": "Centro histórico, Limmat e Lindenhof",
+      "category": "walk",
+      "recommendationInitial": "vale",
+      "suggestedDuration": "2–3 horas, em blocos curtos",
+      "why": "Passeio urbano desde a base por Niederdorf/Limmat; Lindenhof só se a subida e o piso estiverem confortáveis.",
+      "winter": "Pedras e aclives podem escorregar; voltar ao hotel ou usar bonde se necessário.",
+      "approxCost": {
+        "currency": "CHF",
+        "perCouple": 0,
+        "kind": "free"
+      },
+      "costNote": "",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Lindenhof%2C%20Z%C3%BCrich",
+      "hotelDirectionsUrl": "https://www.google.com/maps/dir/?api=1&origin=ibis+Styles+Zurich+City+Center%2C+Stampfenbachstrasse+60+-+8006+ZURICH+-+Switzerland&destination=Lindenhof%2C+Z%C3%BCrich&travelmode=walking",
+      "requiresBooking": false,
+      "bookingNote": "",
+      "sourceUrls": [
+        "https://www.zuerich.com/en/sightseeing-activities/places-to-visit/zurichs-old-town",
+        "https://www.zuerich.com/en/visit/nature/lindenhof"
+      ],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "comment": null
+      }
+    },
+    {
+      "id": "zurich-lake",
+      "cityId": "zurich",
+      "title": "Bellevue e um trecho do lago",
+      "category": "walk",
+      "recommendationInitial": "vale",
+      "suggestedDuration": "45 min–2 horas, flexíveis",
+      "why": "Escolher só um trecho da margem; não exige contornar o lago.",
+      "winter": "Vento do lago e gelo podem tornar melhor uma pausa coberta.",
+      "approxCost": {
+        "currency": "CHF",
+        "perCouple": 0,
+        "kind": "free"
+      },
+      "costNote": "",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bellevue%2C%20Sechsel%C3%A4utenplatz%2C%20Z%C3%BCrich",
+      "hotelDirectionsUrl": "https://www.google.com/maps/dir/?api=1&origin=ibis+Styles+Zurich+City+Center%2C+Stampfenbachstrasse+60+-+8006+ZURICH+-+Switzerland&destination=Bellevue%2C+Sechsel%C3%A4utenplatz%2C+Z%C3%BCrich&travelmode=walking",
+      "requiresBooking": false,
+      "bookingNote": "",
+      "sourceUrls": [
+        "https://www.zuerich.com/en/visit/sport/4-km-jogging-route-in-zurich"
+      ],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "comment": null
+      }
+    },
+    {
+      "id": "zurich-rigi",
+      "cityId": "zurich",
+      "title": "Rigi Kulm de trem, conforme previsão",
+      "category": "mountain",
+      "recommendationInitial": "vale",
+      "suggestedDuration": "Um dia sem outra reserva; cerca de 1h30–2h de deslocamento por sentido conforme conexões",
+      "why": "Melhor equilíbrio entre montanha, lagos e custo se houver boa visibilidade e tarifa favorável.",
+      "winter": "Subir e descer de trem; ficar perto das estações e só caminhar onde o piso permitir. Neve não garantida; sem trilha de crista.",
+      "approxCost": {
+        "currency": "CHF",
+        "perCouple": null,
+        "kind": "reference",
+        "fromPerCouple": 104
+      },
+      "costNote": "Total real não cotado. Dois Saver Day Pass sem Half Fare partem de CHF104/casal, sujeitos a cotas, e já incluem trem desde Zurique e Rigi. Sem passe, montanha CHF168/casal + trem real até Arth-Goldau. Não somar as duas alternativas.",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Rigi%20Kulm%2C%20Switzerland",
+      "hotelDirectionsUrl": "https://www.google.com/maps/dir/?api=1&origin=ibis+Styles+Zurich+City+Center%2C+Stampfenbachstrasse+60+-+8006+ZURICH+-+Switzerland&destination=Rigi+Kulm%2C+Switzerland&travelmode=transit",
+      "requiresBooking": false,
+      "bookingNote": "Escolher 05 OU 07/02 conforme previsão/operação. Se optar por Saver Day Pass, compra antecipada e reembolso restrito; preço da data não garantido.",
+      "sourceUrls": [
+        "https://www.rigi.ch/en/inform/prices/discounts-for-individuals",
+        "https://www.rigi.ch/informieren/preise",
+        "https://www.rigi.ch/_Resources/Persistent/4e4c2dfc2fc467bb57a90e12f5ea4bc315dfac5a/2027_Sales%20Manual%20Rigi.pdf",
+        "https://www.rigi.ch/en/inform/timetables",
+        "https://www.rigi.ch/en/inform/plan-your-trip/rigi-kulm/arrival",
+        "https://www.rigi.ch/en/inform/q-a",
+        "https://www.sbb.ch/en/offers/saver-day-pass"
+      ],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "comment": null
+      },
+      "choiceGroup": "zurich-one-mountain"
+    },
+    {
+      "id": "zurich-uetliberg",
+      "cityId": "zurich",
+      "title": "Uetliberg: alternativa curta",
+      "category": "mountain",
+      "recommendationInitial": "talvez",
+      "suggestedDuration": "2–4 horas, conforme pausa",
+      "why": "Opção local mais curta e econômica; não equivale ao passeio aos Alpes.",
+      "winter": "S10 e breve caminhada apenas com piso bom; sem travessia para Felsenegg e sem neve garantida.",
+      "approxCost": {
+        "currency": "CHF",
+        "perCouple": 38.4,
+        "kind": "reference"
+      },
+      "costNote": "Referência de dois bilhetes ZVV 24h de quatro zonas a CHF19,20; confirmar tarifa/zonas e aproveitar passe existente se aplicável. Torre e refeições não incluídas.",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Uetliberg%2C%20Z%C3%BCrich",
+      "hotelDirectionsUrl": "https://www.google.com/maps/dir/?api=1&origin=ibis+Styles+Zurich+City+Center%2C+Stampfenbachstrasse+60+-+8006+ZURICH+-+Switzerland&destination=Uetliberg%2C+Z%C3%BCrich&travelmode=transit",
+      "requiresBooking": false,
+      "bookingNote": "",
+      "sourceUrls": [
+        "https://www.zvv.ch/de/abos-und-tickets/tickets/24h-tickets.html",
+        "https://www.zvv.ch/de/fahrplan-und-informationen/liniennetzplaene/regionalnetz.html",
+        "https://www.zuerich.com/en/visit/nature/uetliberg-zurichs-very-own-mountain",
+        "https://www.utokulm.ch/anreise"
+      ],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "comment": null
+      },
+      "choiceGroup": "zurich-one-mountain"
+    },
+    {
+      "id": "zurich-titlis",
+      "cityId": "zurich",
+      "title": "Titlis: alternativa mais cara para neve",
+      "category": "mountain",
+      "recommendationInitial": "talvez",
+      "suggestedDuration": "Dia inteiro, com deslocamentos longos",
+      "why": "Só se neve de altitude for prioridade suficiente para pagar mais; escolher em lugar de Rigi, não como segunda montanha.",
+      "winter": "Teleféricos e áreas turísticas; pular Cliff Walk exposto. Abertura e visibilidade dependem do tempo.",
+      "approxCost": {
+        "currency": "CHF",
+        "perCouple": null,
+        "kind": "reference"
+      },
+      "costNote": "Montanha: CHF204/casal pela referência atual online, mais trem real desde Zurique. Saver Day Pass NÃO inclui a subida Titlis. Ice Flyer/Horizon Deck não incluídos.",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=TITLIS%2C%20Engelberg%2C%20Switzerland",
+      "hotelDirectionsUrl": "https://www.google.com/maps/dir/?api=1&origin=ibis+Styles+Zurich+City+Center%2C+Stampfenbachstrasse+60+-+8006+ZURICH+-+Switzerland&destination=TITLIS%2C+Engelberg%2C+Switzerland&travelmode=transit",
+      "requiresBooking": false,
+      "bookingNote": "",
+      "sourceUrls": [
+        "https://www.titlis.ch/en/information/prices",
+        "https://shop.titlis.ch/en/products/bahnticket-titlis",
+        "https://www.titlis.ch/en/destinations/titlis?id=120",
+        "https://www.engelberg.ch/en/cable-cars/titlis",
+        "https://www.zuerich.com/en/visit/nature/mt-titlis-in-winter"
+      ],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "comment": null
+      },
+      "choiceGroup": "zurich-one-mountain"
+    },
+    {
+      "id": "zurich-swiss-chuchi",
+      "cityId": "zurich",
+      "title": "Swiss Chuchi: opção para o jantar de 06/02",
+      "category": "food",
+      "recommendationInitial": "talvez",
+      "suggestedDuration": "Jantar sem pressa",
+      "why": "Escolher UMA das duas casas, no centro, para comemorar o aniversário de Léa e 11 anos de casamento.",
+      "winter": "Alternativa coberta, sem mudar o hotel já reservado.",
+      "approxCost": {
+        "currency": "CHF",
+        "perCouple": 81,
+        "kind": "reference"
+      },
+      "costNote": "Exemplo atual: dois fondues + dois refrigerantes, CHF81. Planejar CHF90–120/casal para variações, sem entrada/sobremesa garantidas.",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Swiss%20Chuchi%2C%20Rosengasse%2010%20/%20Hirschenplatz%2C%20centro%20hist%C3%B3rico%2C%20Z%C3%BCrich",
+      "hotelDirectionsUrl": "https://www.google.com/maps/dir/?api=1&origin=ibis+Styles+Zurich+City+Center%2C+Stampfenbachstrasse+60+-+8006+ZURICH+-+Switzerland&destination=Swiss+Chuchi%2C+Rosengasse+10+%2F+Hirschenplatz%2C+centro+hist%C3%B3rico%2C+Z%C3%BCrich&travelmode=walking",
+      "requiresBooking": false,
+      "bookingNote": "Nenhuma mesa reservada. Se escolherem, confirmar menu/horário e disponibilidade para sábado 06/02.",
+      "sourceUrls": [
+        "https://hotel-adler.ch/en/swiss-chuchi-restaurant/",
+        "https://hotel-adler.ch/wp-content/uploads/2026/11/Menukarte_Winter.pdf"
+      ],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "comment": null
+      },
+      "choiceGroup": "zurich-celebration-dinner"
+    },
+    {
+      "id": "zurich-dezaley",
+      "cityId": "zurich",
+      "title": "Le Dézaley: opção para o jantar de 06/02",
+      "category": "food",
+      "recommendationInitial": "talvez",
+      "suggestedDuration": "Jantar sem pressa",
+      "why": "Escolher UMA das duas casas, no centro, para comemorar o aniversário de Léa e 11 anos de casamento.",
+      "winter": "Alternativa coberta, sem mudar o hotel já reservado.",
+      "approxCost": {
+        "currency": "CHF",
+        "perCouple": 77.6,
+        "kind": "reference"
+      },
+      "costNote": "Exemplo atual: dois fondues + duas cervejas, CHF77,60. As bebidas desse exemplo são alcoólicas. Planejar CHF90–120/casal para variações.",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Le%20D%C3%A9zaley%2C%20R%C3%B6mergasse%209%2C%20junto%20ao%20Grossm%C3%BCnster%2C%20centro%20hist%C3%B3rico%2C%20Z%C3%BCrich",
+      "hotelDirectionsUrl": "https://www.google.com/maps/dir/?api=1&origin=ibis+Styles+Zurich+City+Center%2C+Stampfenbachstrasse+60+-+8006+ZURICH+-+Switzerland&destination=Le+D%C3%A9zaley%2C+R%C3%B6mergasse+9%2C+junto+ao+Grossm%C3%BCnster%2C+centro+hist%C3%B3rico%2C+Z%C3%BCrich&travelmode=walking",
+      "requiresBooking": false,
+      "bookingNote": "Nenhuma mesa reservada. Se escolherem, confirmar menu/horário e disponibilidade para sábado 06/02.",
+      "sourceUrls": [
+        "https://le-dezaley.ch/",
+        "https://le-dezaley.ch/english/menu-en",
+        "https://le-dezaley.ch/english/Wine",
+        "https://le-dezaley.ch/uploads/TagMenue/Saisongetraenke.pdf"
+      ],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "comment": null
+      },
+      "choiceGroup": "zurich-celebration-dinner"
+    }
+  ],
+  "running": [
+    {
+      "id": "run-2027-01-14",
+      "date": "2027-01-14",
+      "cityId": "madrid",
+      "weekday": "quinta-feira",
+      "optional": true,
+      "transferDay": false,
+      "route": "Parque de El Retiro — avenidas principais",
+      "startPoint": "Puerta de Felipe IV, Parque de El Retiro, Madrid",
+      "distanceKm": null,
+      "suggestedDuration": "Livre; voltar quando quiser, sem meta de tempo ou distância",
+      "why": "Entrar após clarear e usar as avenidas principais do parque, com voltas curtas ou ida e volta conforme a disposição.",
+      "winter": "O Ayuntamiento informa abertura de outubro a março das 06h às 22h. Para este roteiro, esperar a claridade; conferir avisos no portão e eventuais fechamentos por tempo adverso.",
+      "surface": "Avenidas amplas e diferentes tipos de piso. Preferir os caminhos principais e observar folhas, poças, cascalho solto e geada.",
+      "note": "Retiro após clarear; ida e volta ou voltas curtas, conforme vontade.",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Puerta%20de%20Felipe%20IV%2C%20Parque%20de%20El%20Retiro%2C%20Madrid",
+      "hotelDirectionsUrl": "https://www.google.com/maps/dir/?api=1&origin=Mercure%20Madrid%20Centro%2C%20Calle%20de%20Lope%20de%20Vega%2049%2C%20Madrid&destination=Puerta%20de%20Felipe%20IV%2C%20Parque%20de%20El%20Retiro%2C%20Madrid&travelmode=walking",
+      "sourceUrls": [
+        "https://www.madrid.es/portales/munimadrid/es/Inicio/El-Ayuntamiento/Normativa/Jardines-de-El-Buen-Retiro/?vgnextchannel=f5b4e3ad92eb8010VgnVCM100000dc0ca8c0RCRD&vgnextfmt=default&vgnextoid=499561945d9ec210VgnVCM2000000c205a0aRCRD",
+        "https://www.strava.com/clubs/retirorunning",
+        "https://retirorunning.com/info"
+      ],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "comment": null
+      }
+    },
+    {
+      "id": "run-2027-01-16",
+      "date": "2027-01-16",
+      "cityId": "madrid",
+      "weekday": "sábado",
+      "optional": true,
+      "transferDay": false,
+      "route": "Parque de El Retiro — avenidas principais",
+      "startPoint": "Puerta de Felipe IV, Parque de El Retiro, Madrid",
+      "distanceKm": null,
+      "suggestedDuration": "Livre; voltar quando quiser, sem meta de tempo ou distância",
+      "why": "Entrar após clarear e usar as avenidas principais do parque, com voltas curtas ou ida e volta conforme a disposição.",
+      "winter": "O Ayuntamiento informa abertura de outubro a março das 06h às 22h. Para este roteiro, esperar a claridade; conferir avisos no portão e eventuais fechamentos por tempo adverso.",
+      "surface": "Avenidas amplas e diferentes tipos de piso. Preferir os caminhos principais e observar folhas, poças, cascalho solto e geada.",
+      "note": "Retiro após clarear; duração livre.",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Puerta%20de%20Felipe%20IV%2C%20Parque%20de%20El%20Retiro%2C%20Madrid",
+      "hotelDirectionsUrl": "https://www.google.com/maps/dir/?api=1&origin=Mercure%20Madrid%20Centro%2C%20Calle%20de%20Lope%20de%20Vega%2049%2C%20Madrid&destination=Puerta%20de%20Felipe%20IV%2C%20Parque%20de%20El%20Retiro%2C%20Madrid&travelmode=walking",
+      "sourceUrls": [
+        "https://www.madrid.es/portales/munimadrid/es/Inicio/El-Ayuntamiento/Normativa/Jardines-de-El-Buen-Retiro/?vgnextchannel=f5b4e3ad92eb8010VgnVCM100000dc0ca8c0RCRD&vgnextfmt=default&vgnextoid=499561945d9ec210VgnVCM2000000c205a0aRCRD",
+        "https://www.strava.com/clubs/retirorunning",
+        "https://retirorunning.com/info"
+      ],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "comment": null
+      }
+    },
+    {
+      "id": "run-2027-01-19",
+      "date": "2027-01-19",
+      "cityId": "london",
+      "weekday": "terça-feira",
+      "optional": true,
+      "transferDay": false,
+      "route": "South Bank / Bankside — margem sul do Tâmisa",
+      "startPoint": "Blackfriars Bridge, South Bank, London",
+      "distanceKm": null,
+      "suggestedDuration": "Livre; voltar quando quiser, sem meta de tempo ou distância",
+      "why": "Escolher um lado da margem e fazer ida e volta: Bankside/Tate Modern a leste ou Southbank Centre a oeste, sem compromisso de chegar a uma atração.",
+      "winter": "As fontes descrevem os caminhos públicos da margem, mas não estabelecem um horário único de abertura de todo o percurso. Observar obras, barreiras, eventos e sinalização local. Preferir claridade.",
+      "surface": "A Visit London descreve caminhos largos, planos e para pedestres na South Bank. Há gargalos, pontes, escadas/rampas e circulação compartilhada em trechos do trajeto.",
+      "note": "South Bank/Bankside após clarear; sem meta de chegar a uma ponte específica.",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Blackfriars%20Bridge%2C%20South%20Bank%2C%20London",
+      "hotelDirectionsUrl": "https://www.google.com/maps/dir/?api=1&origin=ibis%20London%20Blackfriars%2C%2049%20Blackfriars%20Road%2C%20London&destination=Blackfriars%20Bridge%2C%20South%20Bank%2C%20London&travelmode=walking",
+      "sourceUrls": [
+        "https://www.visitlondon.com/things-to-do/london-areas/south-bank",
+        "https://www.strava.com/clubs/LondonSocialRunners?hl=en-GB",
+        "https://www.serpentine.org.uk/running/routes/"
+      ],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "comment": null
+      }
+    },
+    {
+      "id": "run-2027-01-21",
+      "date": "2027-01-21",
+      "cityId": "london",
+      "weekday": "quinta-feira",
+      "optional": true,
+      "transferDay": false,
+      "route": "South Bank / Bankside — margem sul do Tâmisa",
+      "startPoint": "Blackfriars Bridge, South Bank, London",
+      "distanceKm": null,
+      "suggestedDuration": "Livre; voltar quando quiser, sem meta de tempo ou distância",
+      "why": "Escolher um lado da margem e fazer ida e volta: Bankside/Tate Modern a leste ou Southbank Centre a oeste, sem compromisso de chegar a uma atração.",
+      "winter": "As fontes descrevem os caminhos públicos da margem, mas não estabelecem um horário único de abertura de todo o percurso. Observar obras, barreiras, eventos e sinalização local. Preferir claridade.",
+      "surface": "A Visit London descreve caminhos largos, planos e para pedestres na South Bank. Há gargalos, pontes, escadas/rampas e circulação compartilhada em trechos do trajeto.",
+      "note": "South Bank/Bankside; retornar quando quiser.",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Blackfriars%20Bridge%2C%20South%20Bank%2C%20London",
+      "hotelDirectionsUrl": "https://www.google.com/maps/dir/?api=1&origin=ibis%20London%20Blackfriars%2C%2049%20Blackfriars%20Road%2C%20London&destination=Blackfriars%20Bridge%2C%20South%20Bank%2C%20London&travelmode=walking",
+      "sourceUrls": [
+        "https://www.visitlondon.com/things-to-do/london-areas/south-bank",
+        "https://www.strava.com/clubs/LondonSocialRunners?hl=en-GB",
+        "https://www.serpentine.org.uk/running/routes/"
+      ],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "comment": null
+      }
+    },
+    {
+      "id": "run-2027-01-23",
+      "date": "2027-01-23",
+      "cityId": "london",
+      "weekday": "sábado",
+      "optional": true,
+      "transferDay": true,
+      "route": "South Bank / Bankside — margem sul do Tâmisa",
+      "startPoint": "Blackfriars Bridge, South Bank, London",
+      "distanceKm": null,
+      "suggestedDuration": "Curto, somente se houver vontade; sem meta de tempo ou distância",
+      "why": "Escolher um lado da margem e fazer ida e volta: Bankside/Tate Modern a leste ou Southbank Centre a oeste, sem compromisso de chegar a uma atração.",
+      "winter": "As fontes descrevem os caminhos públicos da margem, mas não estabelecem um horário único de abertura de todo o percurso. Observar obras, barreiras, eventos e sinalização local. Preferir claridade.",
+      "surface": "A Visit London descreve caminhos largos, planos e para pedestres na South Bank. Há gargalos, pontes, escadas/rampas e circulação compartilhada em trechos do trajeto.",
+      "note": "Transferência Londres–Bruxelas. Corrida curta só com folga confortável; pode pular.",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Blackfriars%20Bridge%2C%20South%20Bank%2C%20London",
+      "hotelDirectionsUrl": "https://www.google.com/maps/dir/?api=1&origin=ibis%20London%20Blackfriars%2C%2049%20Blackfriars%20Road%2C%20London&destination=Blackfriars%20Bridge%2C%20South%20Bank%2C%20London&travelmode=walking",
+      "sourceUrls": [
+        "https://www.visitlondon.com/things-to-do/london-areas/south-bank",
+        "https://www.strava.com/clubs/LondonSocialRunners?hl=en-GB",
+        "https://www.serpentine.org.uk/running/routes/"
+      ],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "comment": null
+      }
+    },
+    {
+      "id": "run-2027-01-26",
+      "date": "2027-01-26",
+      "cityId": "brussels",
+      "weekday": "terça-feira",
+      "optional": true,
+      "transferDay": true,
+      "route": "Parc de Bruxelles / Warandepark",
+      "startPoint": "Parc de Bruxelles, entrada Rue Royale, Bruxelles",
+      "distanceKm": null,
+      "suggestedDuration": "Curto, somente se houver vontade; sem meta de tempo ou distância",
+      "why": "Usar o contorno e as avenidas principais do parque. O guia oficial informa perímetro de cerca de 1,4 km, mas uma volta completa é opcional.",
+      "winter": "O guia municipal antigo encontrado (2017) menciona 07h–21h no inverno; a página atual de turismo não confirma essa faixa e outras referências divergem. Não tratar esse horário como confirmado para 2027: conferir a sinalização do portão e ir após clarear.",
+      "surface": "Alamedas largas, com trechos de terra/cascalho. Chuva pode produzir lama e poças; geada pode deixar o piso escorregadio. A aproximação tem cruzamentos.",
+      "note": "Transferência Bruxelas–Paris. Parc de Bruxelles somente se houver claridade, portão aberto e folga; pode pular.",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Parc%20de%20Bruxelles%2C%20entrada%20Rue%20Royale%2C%20Bruxelles",
+      "hotelDirectionsUrl": "https://www.google.com/maps/dir/?api=1&origin=ibis%20Brussels%20off%20Grand%20Place%2C%20Grasmarkt%20100%2C%20Bruxelles&destination=Parc%20de%20Bruxelles%2C%20Rue%20Royale%2C%20Bruxelles&travelmode=walking",
+      "sourceUrls": [
+        "https://www.visit.brussels/en/visitors/what-to-do/beautiful-running-routes-brussels",
+        "https://www.visit.brussels/en/visitors/venue-details.Brussels-Park.237417",
+        "https://www.bruxelles.be/sites/default/files/bxl/2017_08_28_BXL_Egmont_FR_site_web.pdf#page=24",
+        "https://sport.brussels/en/activities/running-met-brussels-run-crew-mon-thu-sun/"
+      ],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "comment": null
+      }
+    },
+    {
+      "id": "run-2027-01-28",
+      "date": "2027-01-28",
+      "cityId": "paris",
+      "weekday": "quinta-feira",
+      "optional": true,
+      "transferDay": false,
+      "route": "Rives de Seine — margem direita junto ao Pont de Sully / Port des Célestins",
+      "startPoint": "Pont de Sully, Port des Célestins, Paris",
+      "distanceKm": null,
+      "suggestedDuration": "Livre; voltar quando quiser, sem meta de tempo ou distância",
+      "why": "Descer à margem direita apenas se o acesso estiver aberto e o piso adequado; correr em ida e volta em direção à Île Saint-Louis/Hôtel de Ville, retornando quando quiser.",
+      "winter": "A Prefeitura apresenta o parque público e seus percursos, sem uma faixa única de portaria para todos os acessos. Conferir barreiras e avisos de cheia/obras; não entrar em trecho interditado. Treino com claridade.",
+      "surface": "Espaço de pedestres com circulação de bicicletas, trechos de pavimento/pedras, rampas e escadas. A margem pode sofrer interdição por cheia e ter piso úmido ou com geada.",
+      "note": "Rives de Seine após clarear, com acesso aberto e piso adequado.",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Pont%20de%20Sully%2C%20Port%20des%20C%C3%A9lestins%2C%20Paris",
+      "hotelDirectionsUrl": "https://www.google.com/maps/dir/?api=1&origin=ibis%20Paris%20Bastille%20Op%C3%A9ra%2C%2015%20rue%20Br%C3%A9guet%2C%20Paris&destination=Pont%20de%20Sully%2C%20Port%20des%20C%C3%A9lestins%2C%20Paris&travelmode=walking",
+      "sourceUrls": [
+        "https://www.paris.fr/pages/les-rives-de-seine-s-offrent-a-vous-21328",
+        "https://www.paris.fr/lieux/aire-de-fitness-rives-de-seine-rive-droite-19780"
+      ],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "comment": null
+      }
+    },
+    {
+      "id": "run-2027-01-30",
+      "date": "2027-01-30",
+      "cityId": "paris",
+      "weekday": "sábado",
+      "optional": true,
+      "transferDay": false,
+      "route": "Rives de Seine — margem direita junto ao Pont de Sully / Port des Célestins",
+      "startPoint": "Pont de Sully, Port des Célestins, Paris",
+      "distanceKm": null,
+      "suggestedDuration": "Livre; voltar quando quiser, sem meta de tempo ou distância",
+      "why": "Descer à margem direita apenas se o acesso estiver aberto e o piso adequado; correr em ida e volta em direção à Île Saint-Louis/Hôtel de Ville, retornando quando quiser.",
+      "winter": "A Prefeitura apresenta o parque público e seus percursos, sem uma faixa única de portaria para todos os acessos. Conferir barreiras e avisos de cheia/obras; não entrar em trecho interditado. Treino com claridade.",
+      "surface": "Espaço de pedestres com circulação de bicicletas, trechos de pavimento/pedras, rampas e escadas. A margem pode sofrer interdição por cheia e ter piso úmido ou com geada.",
+      "note": "Rives de Seine; duração e esforço livres.",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Pont%20de%20Sully%2C%20Port%20des%20C%C3%A9lestins%2C%20Paris",
+      "hotelDirectionsUrl": "https://www.google.com/maps/dir/?api=1&origin=ibis%20Paris%20Bastille%20Op%C3%A9ra%2C%2015%20rue%20Br%C3%A9guet%2C%20Paris&destination=Pont%20de%20Sully%2C%20Port%20des%20C%C3%A9lestins%2C%20Paris&travelmode=walking",
+      "sourceUrls": [
+        "https://www.paris.fr/pages/les-rives-de-seine-s-offrent-a-vous-21328",
+        "https://www.paris.fr/lieux/aire-de-fitness-rives-de-seine-rive-droite-19780"
+      ],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "comment": null
+      }
+    },
+    {
+      "id": "run-2027-02-02",
+      "date": "2027-02-02",
+      "cityId": "berlin",
+      "weekday": "terça-feira",
+      "optional": true,
+      "transferDay": false,
+      "route": "Spree / Regierungsviertel — margem urbana do rio e bairro governamental",
+      "startPoint": "Schiffbauerdamm, Berlin",
+      "distanceKm": null,
+      "suggestedDuration": "Livre; voltar quando quiser, sem meta de tempo ou distância",
+      "why": "Usar a margem em direção ao Reichstag/Chancelaria, com ida e volta curta e sem necessidade de completar o circuito oficial. Priorizar este trecho urbano em vez do interior do Tiergarten antes de amanhecer.",
+      "winter": "Os guias oficiais de corrida usam as margens públicas, mas não fixam um horário único para todo o percurso; observar sinalização e restrições de obras, eventos ou segurança. O Tiergarten aparece como sempre acessível na página oficial, o que não significa recomendação para correr lá no escuro.",
+      "surface": "Promenades urbanas com pontes, cruzamentos, compartilhamento com pedestres/ciclistas e diferentes pavimentos. Sombra junto ao rio pode manter placas de gelo.",
+      "note": "Margem urbana da Spree após clarear; retornar antes de qualquer trecho ruim.",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Schiffbauerdamm%2C%20Berlin",
+      "hotelDirectionsUrl": "https://www.google.com/maps/dir/?api=1&origin=Mercure%20Berlin%20City%2C%20Invalidenstrasse%2038%2C%20Berlin&destination=Schiffbauerdamm%2C%20Berlin&travelmode=walking",
+      "sourceUrls": [
+        "https://www.generali-berlin-marathon.com/en/preparation/training/training-tracks",
+        "https://www.visitberlin.de/en/running-course-tiergarten-and-government-quarter",
+        "https://www.berlin.de/tourismus/parks-und-gaerten/3560778-1740419-tiergarten.html"
+      ],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "comment": null
+      }
+    },
+    {
+      "id": "run-2027-02-04",
+      "date": "2027-02-04",
+      "cityId": "berlin",
+      "weekday": "quinta-feira",
+      "optional": true,
+      "transferDay": true,
+      "route": "Spree / Regierungsviertel — margem urbana do rio e bairro governamental",
+      "startPoint": "Schiffbauerdamm, Berlin",
+      "distanceKm": null,
+      "suggestedDuration": "Curto, somente se houver vontade; sem meta de tempo ou distância",
+      "why": "Usar a margem em direção ao Reichstag/Chancelaria, com ida e volta curta e sem necessidade de completar o circuito oficial. Priorizar este trecho urbano em vez do interior do Tiergarten antes de amanhecer.",
+      "winter": "Os guias oficiais de corrida usam as margens públicas, mas não fixam um horário único para todo o percurso; observar sinalização e restrições de obras, eventos ou segurança. O Tiergarten aparece como sempre acessível na página oficial, o que não significa recomendação para correr lá no escuro.",
+      "surface": "Promenades urbanas com pontes, cruzamentos, compartilhamento com pedestres/ciclistas e diferentes pavimentos. Sombra junto ao rio pode manter placas de gelo.",
+      "note": "Voo Berlim–Zurique. Priorizar saída sem pressa; corrida apenas se houver folga real e claridade.",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Schiffbauerdamm%2C%20Berlin",
+      "hotelDirectionsUrl": "https://www.google.com/maps/dir/?api=1&origin=Mercure%20Berlin%20City%2C%20Invalidenstrasse%2038%2C%20Berlin&destination=Schiffbauerdamm%2C%20Berlin&travelmode=walking",
+      "sourceUrls": [
+        "https://www.generali-berlin-marathon.com/en/preparation/training/training-tracks",
+        "https://www.visitberlin.de/en/running-course-tiergarten-and-government-quarter",
+        "https://www.berlin.de/tourismus/parks-und-gaerten/3560778-1740419-tiergarten.html"
+      ],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "comment": null
+      }
+    },
+    {
+      "id": "run-2027-02-06",
+      "date": "2027-02-06",
+      "cityId": "zurich",
+      "weekday": "sábado",
+      "optional": true,
+      "transferDay": false,
+      "route": "Lago de Zurique — Bellevue / Utoquai, pela margem leste",
+      "startPoint": "Bellevue, Sechseläutenplatz, Zürich",
+      "distanceKm": null,
+      "suggestedDuration": "Curto, somente se houver vontade; sem meta de tempo ou distância",
+      "why": "Partir de Bellevue/Sechseläutenplatz, seguir pelo Utoquai em direção ao Zürichhorn e retornar quando quiser, sem compromisso de chegar ao fim da margem.",
+      "winter": "O guia turístico usa as vias públicas da margem, sem horário único de abertura do calçadão. Observar sinalização e fechamentos locais. A faixa 10h–23h visível na página pertence ao negócio Seebad Enge/sauna e não é horário do passeio público.",
+      "surface": "Trecho urbano predominantemente plano e compartilhado com pedestres; travessias e bondes perto de Bellevue. Frio, vento do lago, piso molhado e gelo exigem avaliar cada trecho.",
+      "note": "Comemoração de 11 anos de casamento. Treino curto junto ao lago só se quiserem, sem ocupar o dia. Preservar o dia do aniversário de Léa e 11 anos de casamento.",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bellevue%2C%20Sechsel%C3%A4utenplatz%2C%20Z%C3%BCrich",
+      "hotelDirectionsUrl": "https://www.google.com/maps/dir/?api=1&origin=ibis%20Styles%20Zurich%20City%20Center%2C%20Stampfenbachstrasse%2060%2C%20Z%C3%BCrich&destination=Bellevue%2C%20Sechsel%C3%A4utenplatz%2C%20Z%C3%BCrich&travelmode=walking",
+      "sourceUrls": [
+        "https://www.zuerich.com/en/visit/sport/4-km-jogging-route-in-zurich",
+        "https://www.runstorezurich.com/blogs/run-like-a-local/both-sides-of-the-lake",
+        "https://www.strava.com/routes/3542997471980388362"
+      ],
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "comment": null
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "source-001",
+      "title": "Château de Versailles — versailles prices",
+      "url": "https://www.chateauversailles.fr/tarification",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "source-002",
+      "title": "Château de Versailles — versailles access",
+      "url": "https://en.chateauversailles.fr/plan-your-visit/practical-information",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "source-003",
+      "title": "Château de Versailles — versailles hours",
+      "url": "https://www.chateauversailles.fr/manuel-des-ventes/lieux/chateau",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "source-004",
+      "title": "Château de Versailles — versailles sculptures",
+      "url": "https://www.chateauversailles.fr/sites/default/files/presse/documents/cp_visiter_le_plus_grand_musee_de_sculpture_en_plein_air_0.pdf",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "source-005",
+      "title": "Château de Versailles — versailles orangery",
+      "url": "https://www.chateauversailles.fr/decouvrir/domaine/jardins/orangerie",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "source-006",
+      "title": "Canal oficial Château de Versailles — versailles winter water",
+      "url": "https://www.youtube.com/watch?v=KYXKcgjaa0s",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "source-007",
+      "title": "Île-de-France Mobilités — idf 2027",
+      "url": "https://www.iledefrance-mobilites.fr/tarifs-titres-de-transport-en-commun",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "source-008",
+      "title": "RATP — idf ticket",
+      "url": "https://www.ratp.fr/titres-et-tarifs/ticket-metro-train-rer",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "source-009",
+      "title": "Musée du Louvre — louvre",
+      "url": "https://www.louvre.fr/visiter/horaires-tarifs",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "source-010",
+      "title": "Musée du Louvre — louvre april 2027",
+      "url": "https://api-www.louvre.fr/sites/default/files/2026-12/03-Deliberation_tarifaire.pdf",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "source-011",
+      "title": "Musée d’Orsay — orsay",
+      "url": "https://www.musee-orsay.fr/fr/visite/tarifs",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "source-012",
+      "title": "Cathédrale Notre-Dame — notre dame",
+      "url": "https://www.notredamedeparis.fr/en/visit/reservation-free/",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "source-013",
+      "title": "Cathédrale Notre-Dame — notre dame reservation",
+      "url": "https://resa.notredamedeparis.fr/fr/tickets",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "source-014",
+      "title": "Musée Carnavalet — carnavalet",
+      "url": "https://carnavalet.paris.fr/visiter/informations-pratiques?page=1",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "source-015",
+      "title": "visit.brussels — brussels historic",
+      "url": "https://www.visit.brussels/en/visitors/plan-your-trip/a-legendary-stay-for-history-buffs/day-1-exploring-the-historical-centre",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "source-016",
+      "title": "visit.brussels — brussels montdesarts",
+      "url": "https://www.visit.brussels/en/visitors/plan-your-trip/a-legendary-stay-for-history-buffs/day-2-splendours-of-brussels",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "source-017",
+      "title": "Galeries Royales Saint-Hubert — galleries",
+      "url": "https://www.grsh.be/en/things-to-discover/",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "source-018",
+      "title": "SNCB/NMBS — sncb bruges",
+      "url": "https://www.belgiantrain.be/en/travel-info/origin-destination/brussels-bruges",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "source-019",
+      "title": "BRUSK Brugge — bruges station walk",
+      "url": "https://bruskbrugge.be/en/visit/practical",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "source-020",
+      "title": "Visit Bruges — bruges boat",
+      "url": "https://www.visitbruges.be/en/things-to-do/sightseeing/bruges-boat",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "source-021",
+      "title": "Bouillon — bouillon republique",
+      "url": "https://bouillonlesite.com/bouillon-republique",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "source-022",
+      "title": "Bouillon — bouillon republique menu",
+      "url": "https://bouillonlesite.com/cartes/republique.html",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "source-023",
+      "title": "Bouillon Bruxelles — bouillon bruxelles",
+      "url": "https://bouillonbruxelles.com/fr/menu/notre-carte",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "source-024",
+      "title": "Meia-Noite em Paris — meia noite walk",
+      "url": "https://meianoiteemparis.com.br/passeio/passeios-a-pe-em-portugues-pelos-bairros-de-paris",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "source-025",
+      "title": "Meia-Noite em Paris — meia noite terms",
+      "url": "https://meianoiteemparis.com.br/termos-uso",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "source-026",
+      "title": "Conexão Paris — conexao relationship",
+      "url": "https://www.conexaoparis.com.br/cupons/",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "source-027",
+      "title": "Conexão Paris — conexao instagram",
+      "url": "https://www.conexaoparis.com.br/wp-content/uploads/2026/10/DORDOGNE_CATALOGO_2027_CP.pdf",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "source-028",
+      "title": "Ayuntamiento de Madrid — Jardines de El Buen Retiro",
+      "url": "https://www.madrid.es/portales/munimadrid/es/Inicio/El-Ayuntamiento/Normativa/Jardines-de-El-Buen-Retiro/?vgnextchannel=f5b4e3ad92eb8010VgnVCM100000dc0ca8c0RCRD&vgnextfmt=default&vgnextoid=499561945d9ec210VgnVCM2000000c205a0aRCRD",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "source-029",
+      "title": "Retiro Running — clube público no Strava",
+      "url": "https://www.strava.com/clubs/retirorunning",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "source-030",
+      "title": "Retiro Running — informações",
+      "url": "https://retirorunning.com/info",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "source-031",
+      "title": "Visit London — South Bank",
+      "url": "https://www.visitlondon.com/things-to-do/london-areas/south-bank",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "source-032",
+      "title": "London Social Runners — Strava",
+      "url": "https://www.strava.com/clubs/LondonSocialRunners?hl=en-GB",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "source-033",
+      "title": "Serpentine Running Club — running routes",
+      "url": "https://www.serpentine.org.uk/running/routes/",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "source-034",
+      "title": "Visit Brussels — beautiful running routes",
+      "url": "https://www.visit.brussels/en/visitors/what-to-do/beautiful-running-routes-brussels",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "source-035",
+      "title": "Visit Brussels — Brussels Park",
+      "url": "https://www.visit.brussels/en/visitors/venue-details.Brussels-Park.237417",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "source-036",
+      "title": "Ville de Bruxelles — guia de parques de 2017",
+      "url": "https://www.bruxelles.be/sites/default/files/bxl/2017_08_28_BXL_Egmont_FR_site_web.pdf#page=24",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "source-037",
+      "title": "sport.brussels — Brussels Run Crew",
+      "url": "https://sport.brussels/en/activities/running-met-brussels-run-crew-mon-thu-sun/",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "source-038",
+      "title": "Ville de Paris — Les Rives de Seine s’offrent à vous",
+      "url": "https://www.paris.fr/pages/les-rives-de-seine-s-offrent-a-vous-21328",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "source-039",
+      "title": "Ville de Paris — aire de fitness Rives de Seine rive droite",
+      "url": "https://www.paris.fr/lieux/aire-de-fitness-rives-de-seine-rive-droite-19780",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "source-040",
+      "title": "GENERALI BERLIN MARATHON — training tracks",
+      "url": "https://www.generali-berlin-marathon.com/en/preparation/training/training-tracks",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "source-041",
+      "title": "visitBerlin — Running course Tiergarten and government quarter",
+      "url": "https://www.visitberlin.de/en/running-course-tiergarten-and-government-quarter",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "source-042",
+      "title": "Berlin.de — Tiergarten",
+      "url": "https://www.berlin.de/tourismus/parks-und-gaerten/3560778-1740419-tiergarten.html",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "source-043",
+      "title": "Zürich Tourism / On Running — 4 km jogging route",
+      "url": "https://www.zuerich.com/en/visit/sport/4-km-jogging-route-in-zurich",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "source-044",
+      "title": "Run Store Zurich — Both Sides of the Lake",
+      "url": "https://www.runstorezurich.com/blogs/run-like-a-local/both-sides-of-the-lake",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "source-045",
+      "title": "Strava — Both Sides of the Lake",
+      "url": "https://www.strava.com/routes/3542997471980388362",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "source-046",
+      "title": "Rigi Kulm — fonte oficial",
+      "url": "https://www.rigi.ch/en/inform/prices/discounts-for-individuals",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "source-047",
+      "title": "Rigi Kulm — fonte oficial",
+      "url": "https://www.rigi.ch/informieren/preise",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "source-048",
+      "title": "Rigi Kulm — fonte oficial",
+      "url": "https://www.rigi.ch/_Resources/Persistent/4e4c2dfc2fc467bb57a90e12f5ea4bc315dfac5a/2027_Sales%20Manual%20Rigi.pdf",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "source-049",
+      "title": "Rigi Kulm — fonte oficial",
+      "url": "https://www.rigi.ch/en/inform/timetables",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "source-050",
+      "title": "Rigi Kulm — fonte oficial",
+      "url": "https://www.rigi.ch/en/inform/plan-your-trip/rigi-kulm/arrival",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "source-051",
+      "title": "Rigi Kulm — fonte oficial",
+      "url": "https://www.rigi.ch/en/inform/q-a",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "source-052",
+      "title": "Titlis — fonte oficial",
+      "url": "https://www.titlis.ch/en/information/prices",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "source-053",
+      "title": "Titlis — fonte oficial",
+      "url": "https://shop.titlis.ch/en/products/bahnticket-titlis",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "source-054",
+      "title": "Titlis — fonte oficial",
+      "url": "https://www.titlis.ch/en/destinations/titlis?id=120",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "source-055",
+      "title": "Titlis — fonte oficial",
+      "url": "https://www.engelberg.ch/en/cable-cars/titlis",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "source-056",
+      "title": "Titlis — fonte oficial",
+      "url": "https://www.zuerich.com/en/visit/nature/mt-titlis-in-winter",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "source-057",
+      "title": "Uetliberg — fonte oficial",
+      "url": "https://www.zvv.ch/de/abos-und-tickets/tickets/24h-tickets.html",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "source-058",
+      "title": "Uetliberg — fonte oficial",
+      "url": "https://www.zvv.ch/de/fahrplan-und-informationen/liniennetzplaene/regionalnetz.html",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "source-059",
+      "title": "Uetliberg — fonte oficial",
+      "url": "https://www.zuerich.com/en/visit/nature/uetliberg-zurichs-very-own-mountain",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "source-060",
+      "title": "Uetliberg — fonte oficial",
+      "url": "https://www.utokulm.ch/anreise",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "source-061",
+      "title": "Swiss Chuchi — site/cardápio próprio",
+      "url": "https://hotel-adler.ch/en/swiss-chuchi-restaurant/",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "source-062",
+      "title": "Swiss Chuchi — site/cardápio próprio",
+      "url": "https://hotel-adler.ch/wp-content/uploads/2026/11/Menukarte_Winter.pdf",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "source-063",
+      "title": "Le Dézaley — site/cardápio próprio",
+      "url": "https://le-dezaley.ch/",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "source-064",
+      "title": "Le Dézaley — site/cardápio próprio",
+      "url": "https://le-dezaley.ch/english/menu-en",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "source-065",
+      "title": "Le Dézaley — site/cardápio próprio",
+      "url": "https://le-dezaley.ch/english/Wine",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "source-066",
+      "title": "Le Dézaley — site/cardápio próprio",
+      "url": "https://le-dezaley.ch/uploads/TagMenue/Saisongetraenke.pdf",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "source-067",
+      "title": "SBB — Saver Day Pass",
+      "url": "https://www.sbb.ch/en/offers/saver-day-pass",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "source-068",
+      "title": "Madri — source",
+      "url": "https://www.madrid.es/portales/munimadrid/es/Gestion/Museo-del-Prado/?vgnextchannel=888d566813946010VgnVCM100000dc0ca8c0RCRD&vgnextfmt=default&vgnextoid=060079262ef5d010VgnVCM1000000b205a0aRCRD",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "source-069",
+      "title": "Madri — officialTickets",
+      "url": "https://entradas.museodelprado.es/",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "source-070",
+      "title": "Londres — museumSource",
+      "url": "https://www.visitlondon.com/things-to-do/place/285709-british-museum?tab=ratings",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "source-071",
+      "title": "Londres — foodSource",
+      "url": "https://boroughmarket.org.uk/traders/the-borough-market-store/",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "source-072",
+      "title": "Berlim — topographySource",
+      "url": "https://www.topographie.de/en/your-visit/faq",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "source-073",
+      "title": "Berlim — pergamonSource",
+      "url": "https://www.smb.museum/en/museums-institutions/pergamonmuseum/plan-your-visit/",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "source-074",
+      "title": "covent — fonte oficial",
+      "url": "https://www.visitlondon.com/things-to-do/place/4358212-covent-garden",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "source-075",
+      "title": "palace — fonte oficial",
+      "url": "https://www.patrimonionacional.es/visita/palacio-real-de-madrid",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "source-076",
+      "title": "palaceTickets — fonte oficial",
+      "url": "https://tickets.patrimonionacional.es/es/tickets/palacio-real-de-madrid",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "source-077",
+      "title": "wall — fonte oficial",
+      "url": "https://www.stiftung-berliner-mauer.de/de/gedenkstaette-berliner-mauer/besuch/informationen",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "source-078",
+      "title": "oldtown — fonte oficial",
+      "url": "https://www.zuerich.com/en/sightseeing-activities/places-to-visit/zurichs-old-town",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "source-079",
+      "title": "lindenhof — fonte oficial",
+      "url": "https://www.zuerich.com/en/visit/nature/lindenhof",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "source-080",
+      "title": "Spain.info — Barrio de las Letras",
+      "url": "https://www.spain.info/es/lugares-interes/barrio-las-letras/",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "source-081",
+      "title": "Visit London — Westminster",
+      "url": "https://www.visitlondon.com/things-to-do/london-areas/westminster",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "source-082",
+      "title": "Paris je t’aime — essenciais",
+      "url": "https://parisjetaime.com/eng/article/the-essentials-a264",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "source-083",
+      "title": "Paris je t’aime — Montmartre",
+      "url": "https://parisjetaime.com/eng/article/montmartre-village-in-paris-a728",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "source-084",
+      "title": "visitBerlin — Brandenburg Gate",
+      "url": "https://www.visitberlin.de/en/brandenburg-gate",
+      "checkedAt": "2026-12-23"
+    }
+  ]
+}

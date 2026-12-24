@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#112e45">
+  <meta name="description" content="Nosso diário da Europa 2027: dias leves, passeios por bairro, corrida e sugestões para revisar juntos.">
+  <title>Europa 2027 · Nosso diário de viagem</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./app.js"></script>
+  <script defer src="./practical.js"></script>
+</head>
+<body>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+  <header class="masthead">
+    <a class="wordmark" href="#inicio" aria-label="Europa 2027, início"><span class="mark" aria-hidden="true">e.</span><span>EUROPA <strong>2027</strong></span></a>
+    <div class="masthead-note">Um dia de cada vez.</div>
+    <button class="button button-quiet print-button" type="button" onclick="window.print()">Imprimir</button>
+  </header>
+  <nav class="main-nav" aria-label="Navegação principal">
+    <a href="#preparativos">Antes de viajar</a><a href="#dias">Dias</a><a href="#cidades">Cidades</a><a href="#lugares">Lugares</a><a href="#corridas">Corridas</a><a href="#revisao">Revisão de Israel</a><a href="#fontes">Fontes</a>
+  </nav>
+  <main id="conteudo">
+    <section class="hero" id="inicio" aria-labelledby="titulo">
+      <div class="hero-copy"><p class="eyebrow">NOSSO DIÁRIO DE VIAGEM</p><h1 id="titulo">A Europa,<br>no nosso ritmo.</h1><p class="hero-description">Uma ideia principal por dia. Tempo para caminhar, tomar um café e mudar de planos.</p><p class="trip-dates" id="trip-dates">13 de janeiro a 8 de fevereiro de 2027</p><p class="departure-note">Saída do Brasil em 12 de janeiro. Todos os horários são locais.</p><div class="hero-actions"><a class="button button-dark" href="#dias">Explorar os dias</a><a class="button button-outline" href="#revisao">Revisar sugestões</a></div></div>
+      <div class="hero-art" aria-hidden="true"><svg viewBox="0 0 420 290" role="presentation"><path class="route-line" d="M43 218 C120 230 75 64 160 96 S210 220 279 166 S288 53 378 63"/><circle cx="43" cy="218" r="8"/><circle cx="160" cy="96" r="8"/><circle cx="226" cy="191" r="8"/><circle cx="279" cy="166" r="8"/><circle cx="378" cy="63" r="8"/><path class="mountains" d="m265 275 38-60 18 28 22-41 45 73m-85-60 7 19 11 9m22-41 9 26 8-4"/><text x="14" y="251">COMEÇAR</text><text x="306" y="36">CELEBRAR</text><path class="sun" d="M365 102v12m0 40v12m-32-32h12m40 0h12m-54-22 9 9m27 27 9 9m-45 0 9-9m27-27 9-9"/><circle class="sun" cx="365" cy="134" r="16"/></svg><p>Novos lugares.<br>Boas memórias.<br>Sem pressa.</p></div>
+    </section>
+    <div id="loading" class="notice" role="status">Carregando os dias da viagem…</div>
+    <div id="app-content" hidden>
+      <div class="trip-strip" id="trip-strip" aria-label="Resumo da viagem"></div>
+      <aside class="principles"><span class="pill">PLANO FLEXÍVEL</span><p>Horários de voos e transportes são compromissos. Os passeios são sugestões: dias de deslocamento ficam livres, e os opcionais só entram se houver vontade.</p></aside>
+      <section class="section practical-section" id="preparativos" aria-labelledby="practical-title"><div class="section-heading"><div><p class="eyebrow">PARA VIAJAR COM TRANQUILIDADE</p><h2 id="practical-title">Antes de sair.</h2></div></div><div id="entry-summary"><p>Carregando orientações oficiais de entrada…</p></div><details class="practical-details"><summary>Idiomas e frases para hotel e restaurante</summary><div id="language-summary"></div><label class="field"><span>Frases em</span><select id="phrase-language"><option value="en">Inglês</option><option value="es">Espanhol</option><option value="fr">Francês</option><option value="de">Alemão</option></select></label><div id="phrase-list"></div></details></section>
+      <section class="section" id="dias" aria-labelledby="dias-title">
+        <div class="section-heading"><div><p class="eyebrow">O CAMINHO, DIA A DIA</p><h2 id="dias-title">Dias para viver.</h2></div><span class="section-meta" id="day-count"></span></div>
+        <div class="toolbar"><label class="field field-select"><span>Ver cidade</span><select id="day-city"><option value="all">Todas as cidades</option></select></label><label class="check-label"><input id="show-optionals" type="checkbox" checked><span>Mostrar opcionais</span></label><label class="check-label"><input id="essential-only" type="checkbox"><span>Só os essenciais</span></label></div>
+        <div id="days-list" class="days-list"></div><p id="days-empty" class="empty" hidden>Nenhum dia corresponde a esse filtro.</p>
+      </section>
+      <section class="section" id="cidades" aria-labelledby="cidades-title"><div class="section-heading"><div><p class="eyebrow">CADA LUGAR TEM SEU RITMO</p><h2 id="cidades-title">Nossas bases.</h2></div></div><div id="cities-list" class="cities-grid"></div></section>
+      <section class="section" id="lugares" aria-labelledby="lugares-title">
+        <div class="section-heading"><div><p class="eyebrow">ESCOLHER TAMBÉM É VIAJAR</p><h2 id="lugares-title">O que vale conhecer?</h2></div><p class="heading-note">Sugestões iniciais. Avaliações de arquivos importados aparecem separadas, com autor e comentário.</p></div>
+        <div class="toolbar attraction-tools"><label class="field search-field"><span>Buscar lugar ou bairro</span><input id="attraction-search" type="search" placeholder="Museu, parque, bairro…"></label><label class="field field-select"><span>Cidade</span><select id="attraction-city"><option value="all">Todas</option></select></label><label class="field field-select"><span>Indicação inicial</span><select id="attraction-verdict"><option value="all">Todas</option><option value="vale">Vale</option><option value="talvez">Talvez</option><option value="pular">Pular</option></select></label></div>
+        <p class="result-count" id="attraction-count" aria-live="polite"></p><div id="attractions-list" class="attractions-grid"></div><p id="attractions-empty" class="empty" hidden>Nenhum lugar encontrado. Tente outra busca.</p>
+      </section>
+      <section class="section running-section" id="corridas" aria-labelledby="corridas-title"><div class="section-heading"><div><p class="eyebrow">MOVIMENTO, SEM COBRANÇA</p><h2 id="corridas-title">Correr também é conhecer.</h2></div></div><div class="running-intro"><strong>Terças, quintas e sábados</strong><p>Treinos são opcionais. Priorizar luz do dia e piso sem neve ou gelo. No dia de transferência, vale descansar. Os percursos são sugestões para adaptar à disposição do dia.</p></div><div id="running-list" class="running-grid"></div></section>
+      <section class="section review-section" id="revisao" aria-labelledby="revisao-title"><div class="section-heading"><div><p class="eyebrow">OLHAR DE QUEM CONHECE</p><h2 id="revisao-title">Israel, o que você acha?</h2></div><p class="heading-note">Marque Vale, Talvez ou Pular nos dias e lugares. Depois, exporte o arquivo ou gere um relatório PDF para enviar ao Maicon.</p></div><label class="field reviewer-name-field"><span>Nome de quem está revisando</span><input id="reviewer-name" type="text" maxlength="80" autocomplete="name" placeholder="Preencha uma vez para assinar as avaliações"></label><div class="review-summary" id="review-summary"></div><div id="review-connection" class="notice small-notice" role="status">As avaliações ficam apenas neste aparelho. Exporte o arquivo ou o PDF para compartilhar.</div><div class="review-actions"><button class="button button-dark" id="review-report-button" type="button">Relatório para PDF / imprimir</button><button class="button button-outline" id="export-reviews" type="button">Exportar revisão</button><button class="button button-outline" id="import-reviews" type="button">Importar revisão</button><input id="import-review-file" type="file" accept="application/json,.json" hidden><a class="text-link" href="#lugares">Escolher um lugar para revisar</a></div><h3 class="imported-heading">Avaliações de arquivos importados</h3><div id="shared-reviews" class="shared-reviews"></div></section>
+      <section class="section sources-section" id="fontes" aria-labelledby="fontes-title"><div class="section-heading"><div><p class="eyebrow">PARA CONFERIR COM CALMA</p><h2 id="fontes-title">Links e fontes.</h2></div></div><p>Valores, horários e condições podem mudar. Confira a fonte oficial antes de comprar ou sair do hotel.</p><div id="sources-list" class="sources-list"></div><p id="updated-note" class="fine-print"></p></section>
+    </div>
+  </main>
+  <footer><a class="wordmark" href="#inicio"><span class="mark" aria-hidden="true">e.</span><span>EUROPA <strong>2027</strong></span></a><p>Roteiro sugestivo. Espaço para mudar de ideia.</p><a href="#inicio">Voltar ao início</a></footer>
+  <dialog id="review-report" aria-labelledby="review-report-title"><div class="report-toolbar"><button class="button button-outline" id="close-review-report" type="button">Fechar</button><button class="button button-outline" id="download-review-html" type="button">Baixar relatório HTML</button><button class="button button-dark" id="print-review-report" type="button">Imprimir / salvar PDF</button></div><div id="review-report-content"></div></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>
