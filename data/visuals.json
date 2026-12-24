@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "updated": "2026-12-23",
+  "cities": {
+    "madrid": {
+      "src": "assets/images/madrid.jpg",
+      "alt": "Plaza Mayor de Madri com fachadas históricas iluminadas pelo sol.",
+      "credit": "Gerda Arendt / Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Plaza_Mayor,_Madrid,_low_sun.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    "paris": {
+      "src": "assets/images/paris.jpg",
+      "alt": "Torre Eiffel junto ao rio Sena em Paris, com barcos e árvores nas margens.",
+      "credit": "Nicolas Halftermeyer / Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eiffel_Tower_by_the_Seine_river,_Paris,_2_March_2014.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "brussels": {
+      "src": "assets/images/brussels.jpg",
+      "alt": "Grand-Place de Bruxelas com as fachadas ornamentadas dos edifícios históricos.",
+      "credit": "Joseolgon / Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grand_Place_(Brussels)_(1).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "london": {
+      "src": "assets/images/london.jpg",
+      "alt": "Tower Bridge sobre o rio Tâmisa em Londres, sob céu nublado.",
+      "credit": "Victor Gleim, “Tower Bridge Pano” / Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tower_Bridge_Pano.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "berlin": {
+      "src": "assets/images/berlin.jpg",
+      "alt": "Portão de Brandemburgo iluminado ao entardecer, em Berlim.",
+      "credit": "CruiseTommy, “Brandenburger Tor (2)” / Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brandenburger_Tor_(2).jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "zurich": {
+      "src": "assets/images/zurich.jpg",
+      "alt": "Rio Limmat e edifícios do centro histórico de Zurique, com o Grossmünster.",
+      "credit": "Pedro Szekely, “Zurich, Limmat (23940800032)” / Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zurich,_Limmat_(23940800032).jpg",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+    }
+  },
+  "attractions": {
+    "paris-louvre": {
+      "src": "assets/images/paris-louvre.jpg",
+      "alt": "Fachada histórica do Louvre na Cour Carrée, com arcadas e esculturas renascentistas.",
+      "credit": "Jean-Pierre Dalbéra from Paris, France / Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:La_fa%C3%A7ade_Renaissance_de_la_cour_carr%C3%A9e_du_Palais_du_Louvre,_Paris_2010.jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    },
+    "paris-notredame-seine": {
+      "src": "assets/images/paris-notredame.jpg",
+      "alt": "Fachada oeste da catedral de Notre-Dame de Paris, com suas duas torres.",
+      "credit": "Haech / Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Notre-Dame_de_Paris_West_front_2015-07-27.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "paris-champs-arc": {
+      "src": "assets/images/paris-arc.jpg",
+      "alt": "Arco do Triunfo de Paris iluminado à noite, visto do exterior.",
+      "credit": "Wilfredo Rodríguez (Wilfredor) / Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arc_de_Triomphe_de_l%27%C3%89toile_at_night_vertical_fix.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    "london-british-museum": {
+      "src": "assets/images/london-british-museum.jpg",
+      "alt": "Fachada principal do British Museum em Londres.",
+      "credit": "Andres Rueda, “The British Museum (Front)” / Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_British_Museum_(Front).jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    },
+    "zurich-lucerne": {
+      "src": "assets/images/lucerne.jpg",
+      "alt": "Ponte Kapellbrücke, torre de água e centro histórico de Lucerna, vistos sobre o rio Reuss.",
+      "credit": "Leonhard Lenz, “Kapellbrücke Luzern 2022-10-01 03” / Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kapellbr%C3%BCcke_Luzern_2022-10-01_03.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    "berlin-wall-bernauer": {
+      "src": "assets/images/berlin-wall.jpg",
+      "alt": "Trecho preservado do Muro de Berlim no Memorial da Bernauer Straße.",
+      "credit": "Ansgar Koreng, “Berliner Mauer, Bernauer Straße, Berlin-Mitte, 160326, ako” / CC BY 3.0 (DE), Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Berliner_Mauer,_Bernauer_Stra%C3%9Fe,_Berlin-Mitte,_160326,_ako.jpg",
+      "license": "CC BY 3.0 de",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/de/deed.en"
+    }
+  },
+  "displayNote": "Fotografias reais dos locais, ilustrativas; não representam previsão de clima nem fotos dos hotéis. Enquadramento adaptado à tela. Fotografias mantêm suas licenças indicadas."
+}
