@@ -4,12 +4,12 @@
   const $$ = (s, root = document) => [...root.querySelectorAll(s)];
   const escape = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const arr = value => Array.isArray(value) ? value : value ? [value] : [];
-  const labels = {vale:'Vale a pena', talvez:'Talvez', pular:'Pode pular'};
+  const labels = {vale:'Concordo', pular:'Não concordo', talvez:'Talvez'};
+  const recommendationLabels={vale:'Vale a pena',pular:'Eu deixaria de fora',talvez:'Opcional'};
   const verdict = value => ({'vale-a-pena':'vale','pode-pular':'pular','skip':'pular','worth':'vale','maybe':'talvez'}[value] || value || 'talvez');
   const cityMap = new Map(), itemMap = new Map();
   const DRAFT_KEY = 'eurotour-2027-review-drafts-v1';
-  let drafts = {}, data = null, shared = [], toastTimer, reviewerName = '';
-  try { reviewerName = localStorage.getItem('eurotour-2027-reviewer-name') || ''; } catch (_) {}
+  let drafts = {}, data = null, shared = [], toastTimer;
   const IMPORT_KEY = 'eurotour-2027-imported-reviews-v1';
   try { shared = JSON.parse(localStorage.getItem(IMPORT_KEY) || '[]'); } catch (_) {}
   try { drafts = JSON.parse(localStorage.getItem(DRAFT_KEY) || '{}'); } catch (_) {}
@@ -44,12 +44,21 @@
   }
   function savedReviewHtml(review, includeTitle=false) {
     const item=itemMap.get(review.itemId);
-    return `<article class="saved-review">${includeTitle?`<h4>${escape(item?.title||review.itemTitle||review.itemId)}</h4>`:''}<span class="badge ${escape(review.verdict)}">${labels[review.verdict]}</span>${review.comment?`<p>${escape(review.comment)}</p>`:''}<p class="review-by"><strong>${escape(review.reviewer)}</strong>${review.date?` · ${escape(date(String(review.date).slice(0,10)))}`:''} · arquivo importado</p>${review.fileName?`<p class="review-by">Origem: ${escape(review.fileName)}</p>`:''}</article>`;
+    return `<article class="saved-review">${includeTitle?`<h4>${escape(review.itemTitle||item?.title||review.itemId)}</h4>`:''}<span class="badge ${escape(review.verdict)}">${labels[review.verdict]}</span>${review.proposal?`<p class="review-proposal">Proposta: ${escape(review.proposal)}</p>`:''}${review.comment?`<p>${escape(review.comment)}</p>`:''}<p class="review-by"><strong>${escape(review.reviewer)}</strong>${review.date?` · ${escape(date(String(review.date).slice(0,10)))}`:''} · arquivo importado</p>${review.fileName?`<p class="review-by">Origem: ${escape(review.fileName)}</p>`:''}</article>`;
   }
   function reviewStatusHtml(id) { const list=itemReviews(id); return list.length ? `<span class="review-status confirmed">${list.length} ${list.length>1?'avaliações importadas':'avaliação importada'}</span>` : '<span class="review-status">Aguardando revisão de Israel</span>'; }
+  function proposalFor(id) {
+    if(id.startsWith('day-'))return 'Avaliar o conjunto de passeios e a organização desta data.';
+    const item=itemMap.get(id);
+    if(item?.inactive)return 'Atividade retirada da proposta atual.';
+    const day=data?.days.find(d=>[...arr(d.mainIds),...arr(d.optionalIds),...arr(d.excludedIds)].includes(id));
+    if(day?.excludedIds?.includes(id))return 'Deixar esta visita de fora do roteiro.';
+    if(day?.optionalIds?.includes(id))return 'Manter como alternativa opcional para esta data.';
+    return 'Incluir neste passeio da data indicada.';
+  }
   function reviewFormHtml(id, title) {
     const d=drafts[id]||{};
-    return `<form class="review-form" data-review-id="${escape(id)}" data-title="${escape(title)}"><h4>Seu olhar sobre ${id.startsWith('day-')?'este dia':'este lugar'}</h4><p class="form-note">Rascunho guardado apenas neste aparelho. Para compartilhar com Maicon, exporte a revisão ou gere o relatório PDF.</p><fieldset class="verdict-options"><legend>O que você recomenda?</legend>${Object.entries(labels).map(([key,label])=>`<button class="verdict-choice" type="button" data-verdict="${key}" aria-pressed="${d.verdict===key}">${label}</button>`).join('')}</fieldset><label class="field"><span>Seu nome</span><input name="reviewer" type="text" autocomplete="name" maxlength="80" placeholder="Como quer assinar a avaliação" value="${escape(d.reviewer||reviewerName||'')}" required></label><label class="field"><span>Comentário</span><textarea name="comment" rows="3" maxlength="2000" placeholder="Vale a visita no inverno? Mudaria o dia, o tempo ou a ordem?">${escape(d.comment||'')}</textarea></label><button class="button button-dark" type="submit">Guardar avaliação neste aparelho</button><p class="form-status" role="status">${d.verdict||d.comment?'Rascunho neste aparelho. Exporte ou gere o PDF para compartilhar.':''}</p></form>`;
+    return `<form class="review-form compact-review" data-review-id="${escape(id)}" data-title="${escape(title)}" data-proposal="${escape(proposalFor(id))}"><fieldset class="verdict-options"><legend>Israel, ${id.startsWith('day-')?'este dia':'este passeio'} faz sentido?</legend>${Object.entries(labels).map(([key,label])=>`<button class="verdict-choice" type="button" data-verdict="${key}" aria-pressed="${d.verdict===key}">${label}</button>`).join('')}</fieldset><p class="form-status" role="status">${d.verdict?'Escolha guardada neste aparelho.':''}</p></form>`;
   }
   function refreshInlineReviews() {
     $$('[data-saved-for]').forEach(el=>el.innerHTML=itemReviews(el.dataset.savedFor).map(r=>savedReviewHtml(r)).join(''));
@@ -60,7 +69,7 @@
     const summary=$('#review-summary'); if(!summary)return;
     const reviewed=new Set(shared.map(r=>r.itemId));
     const pending=Object.values(drafts).filter(d=>d.verdict).length;
-    summary.innerHTML=`<span><strong>${reviewed.size}</strong> itens com avaliação importada</span><span><strong>${Math.max(0,itemMap.size-reviewed.size)}</strong> aguardando revisão importada</span><span><strong>${pending}</strong> rascunhos neste aparelho</span>`;
+    summary.innerHTML=`<span><strong>${reviewed.size}</strong> itens com avaliação importada</span><span><strong>${Math.max(0,[...itemMap.values()].filter(item=>!item.inactive).length-[...reviewed].filter(id=>!itemMap.get(id)?.inactive).length)}</strong> aguardando revisão importada</span><span><strong>${pending}</strong> rascunhos neste aparelho</span>`;
     const root=$('#shared-reviews');
     if(root)root.innerHTML=shared.length?shared.map(r=>savedReviewHtml(r,true)).join(''):'<p class="empty">Nenhum arquivo importado. Israel pode revisar, exportar o JSON e enviar ao Maicon. O arquivo importado aparecerá aqui; não há sincronização online.</p>';
     let batch=$('#batch-review-box');
@@ -71,41 +80,42 @@
     $('#cities-list').innerHTML=data.cities.map(city=>{
       const stay=city.stay||{},hotel=city.hotel||{};
       const breakfast=hotel.breakfastIncluded ?? city.breakfastIncluded ?? data.meta.breakfastIncluded;
-      return `<article class="city-card" id="cidade-${escape(city.id)}"><p class="eyebrow">${escape(city.country||'')}</p><h3>${escape(city.name)}</h3><p class="city-dates">${escape(date(stay.checkIn))} a ${escape(date(stay.checkOut))}${stay.nights?` · ${stay.nights} noites`:''}</p>${city.why||city.note?`<p>${escape(city.why||city.note)}</p>`:''}${city.gettingAroundNote?`<p>${escape(city.gettingAroundNote)}</p>`:''}${city.mealNote?`<p>${escape(city.mealNote)}</p>`:''}${arr(city.mealSuggestions).length?`<details class="meal-suggestions"><summary>Ideias para comer</summary>${arr(city.mealSuggestions).map(m=>`<p><strong>${escape(m.name)}</strong>${m.note?`<br>${escape(m.note)}`:''}<br>${link(m.mapsUrl,'Ver no mapa')}${m.sourceUrl?' · '+link(m.sourceUrl,'Site oficial'):''}</p>`).join('')}</details>`:''}<div class="hotel-line"><span>Nossa base</span><strong>${escape(hotel.name||'Hotel a confirmar')}</strong>${hotel.address?`<span>${escape(hotel.address)}</span>`:''}${breakfast===true?'<span class="hotel-breakfast">Café da manhã incluído</span>':typeof breakfast==='string'?`<span class="hotel-breakfast">${escape(breakfast)}</span>`:'<span>Café da manhã: conferir na reserva</span>'}${hotel.checkInPolicy||hotel.checkOutPolicy?`<p class="fine-print">${escape([hotel.checkInPolicy,hotel.checkOutPolicy].filter(Boolean).join(' '))}</p>`:''}${hotel.mapsUrl?link(hotel.mapsUrl,'Ver hotel no mapa','text-link'):''}</div></article>`;
+      return `<article class="city-card" id="cidade-${escape(city.id)}"><p class="eyebrow">${escape(city.country||'')}</p><h3>${escape(city.name)}</h3><p class="city-dates">${escape(date(stay.checkIn))} a ${escape(date(stay.checkOut))}${stay.nights?` · ${stay.nights} noites`:''}</p>${city.why||city.note?`<p>${escape(city.why||city.note)}</p>`:''}${city.gettingAroundNote?`<p>${escape(city.gettingAroundNote)}</p>`:''}${city.mealNote?`<p>${escape(city.mealNote)}</p>`:''}<div class="hotel-line"><span>Nossa base</span><strong>${escape(hotel.name||'Hotel a confirmar')}</strong>${hotel.address?`<span>${escape(hotel.address)}</span>`:''}${breakfast===true?'<span class="hotel-breakfast">Café da manhã incluído</span>':typeof breakfast==='string'?`<span class="hotel-breakfast">${escape(breakfast)}</span>`:'<span>Café da manhã: conferir na reserva</span>'}${hotel.checkInPolicy||hotel.checkOutPolicy?`<p class="fine-print">${escape([hotel.checkInPolicy,hotel.checkOutPolicy].filter(Boolean).join(' '))}</p>`:''}${hotel.mapsUrl?link(hotel.mapsUrl,'Ver hotel no mapa','text-link'):''}</div></article>`;
     }).join('');
   }
-  function dayAttractions(ids, optional=false) {
+  function dayAttractions(ids, day, placement='main') {
     const essentials=$('#essential-only').checked;
-    return arr(ids).map(id=>itemMap.get(id)).filter(Boolean).filter(a=>!essentials||verdict(a.recommendationInitial)==='vale').map(a=>`<div class="day-block ${optional?'optional':''}"><p class="block-label">${optional?'Se der vontade':'Ideia principal'}${a.neighborhood?` · ${escape(a.neighborhood)}`:''}</p><h4><a href="#lugar/${encodeURIComponent(a.id)}">${escape(a.title)}</a></h4>${a.why?`<p>${escape(a.why)}</p>`:''}<div class="day-links">${a.mapsUrl?link(a.mapsUrl,'Ver no mapa'):''}<a href="#lugar/${encodeURIComponent(a.id)}">Detalhes e revisão</a></div></div>`).join('');
+    return arr(ids).map(id=>itemMap.get(id)).filter(Boolean).filter(a=>!essentials||a.requiredByUser||verdict(a.recommendationInitial)==='vale').map(a=>{
+      const v=verdict(a.recommendationInitial),role=placement==='main'?'Passeio deste dia':placement==='excluded'?'Eu deixaria de fora':'Alternativa para esta data';
+      const booking=a.bookingNote||(a.requiresBooking?'Reservar ingresso oficial se escolher esta visita.':'Normalmente sem reserva; conferir condições atuais.');
+      return `<article class="attraction dated-attraction ${escape(placement)}" id="lugar-${escape(a.id)}"><div class="attraction-top"><p class="attraction-location">${escape(date(day.date))} · ${escape(cityName(a.cityId))} · ${role}</p><h3>${escape(a.title)}</h3><div class="attraction-tags">${a.requiredByUser?'<span class="badge essential">Prioridade confirmada por vocês</span>':`<span class="badge ${escape(v)}">Sugestão inicial: ${recommendationLabels[v]}</span>`}${a.suggestedDuration?`<span class="badge">${escape(a.suggestedDuration)}</span>`:''}</div><p class="attraction-blurb">${escape(a.why||'Uma opção para conhecer com calma.')}</p>${a.relaxedPlan?`<p>${escape(a.relaxedPlan)}</p>`:''}</div><details><summary>Como visitar, custo e avaliação</summary><div class="attraction-detail"><dl class="detail-list">${a.winter?`<div><dt>No inverno</dt><dd>${escape(a.winter)}</dd></div>`:''}<div><dt>Quanto custa</dt><dd>${escape(currencyLabel(a.approxCost))}${a.costNote?`<br>${escape(a.costNote)}`:''}</dd></div><div><dt>Ingresso e reserva</dt><dd>${escape(booking)}</dd></div></dl><div class="attraction-links">${link(a.mapsUrl,'Abrir Maps','button button-outline')}${link(a.hotelDirectionsUrl,'Caminho do hotel','button button-outline')}${a.bookingUrl?link(a.bookingUrl,'Ingresso / site oficial','button button-outline'):arr(a.sourceUrls).length?link(a.sourceUrls[0],'Site oficial','button button-outline'):''}</div><div data-status-for="${escape(a.id)}">${reviewStatusHtml(a.id)}</div><div data-saved-for="${escape(a.id)}">${itemReviews(a.id).map(r=>savedReviewHtml(r)).join('')}</div></div></details>${reviewFormHtml(a.id,`${date(day.date)} · ${a.title}`)}</article>`;
+    }).join('');
+  }
+  function runningHtml(run) {
+    if(!run)return '';
+    const light=run.daylight||{};
+    return `<article class="running-card dated-running" id="corrida-${escape(run.id)}"><p class="block-label">${escape(date(run.date))} · ${escape(cityName(run.cityId))} · antes do café no hotel</p><h3>${escape(run.startTime||'08:00')} · corrida da manhã</h3><p><strong>${escape(run.route)}</strong></p><p>${escape(run.morningPlan||'Sair do hotel por volta de 08h, correr no ritmo habitual e voltar para o café da manhã. Confirmar o horário do bufê na recepção.')}</p>${light.civilDawn&&light.sunrise?`<p class="daylight-note">Primeira claridade civil: aproximadamente ${escape(light.civilDawn)} · nascer do sol: ${escape(light.sunrise)} (horários locais).</p>`:''}<details><summary>Percurso, claridade e cuidados com o piso</summary>${run.suggestedDuration?`<p>${escape(run.suggestedDuration)}</p>`:''}${run.why?`<p>${escape(run.why)}</p>`:''}${run.note?`<p>${escape(run.note)}</p>`:''}${run.surface?`<p><strong>Piso:</strong> ${escape(run.surface)}</p>`:''}${run.winter?`<p>${escape(run.winter)}</p>`:''}${light.note?`<p>${escape(light.note)}</p>`:''}<div class="day-links">${link(run.mapsUrl,'Ver percurso no mapa')}${link(run.hotelDirectionsUrl,'Caminho do hotel')}${light.sourceUrl?link(light.sourceUrl,'Horários do sol'):''}</div></details><p class="fine-print">Antes do café em todos os casos. Se o piso estiver escorregadio ou faltar tempo no dia de viagem, encurtar ou pular, sem transferir o treino para depois dos passeios.</p></article>`;
   }
   function transportHtml(items) {
     return arr(items).map(t=>typeof t==='string'?`<p>${escape(t)}</p>`:`<div class="day-block"><p class="block-label">Deslocamento${t.mode?` · ${escape(t.mode)}`:''}</p><p>${escape(t.label||t.title||t.route||[t.from,t.to].filter(Boolean).join(' → '))}</p>${t.note?`<p>${escape(t.note)}</p>`:''}${t.departure||t.arrival?`<p>${escape([t.operator,t.service].filter(Boolean).join(' · '))}${t.operator||t.service?' · ':''}${escape([t.departure?`Saída ${t.departure}`:'',t.arrival?`Chegada ${t.arrival}${t.arrival_date&&t.arrival_date!==t.date?' ('+date(t.arrival_date)+')':''}`:''].filter(Boolean).join(' · '))} · horários locais</p>`:''}${t.url?link(t.url,'Conferir transporte'):''}</div>`).join('');
   }
   function renderDays() {
-    const filter=$('#day-city').value;
-    const list=data.days.filter(d=>filter==='all'||d.cityId===filter);
+    const filter=$('#day-city').value,query=$('#day-search').value.toLocaleLowerCase('pt-BR').trim(),runningOnly=$('#running-only').checked;
+    const list=data.days.filter(d=>{
+      if(filter!=='all'&&d.cityId!==filter)return false;
+      if(runningOnly&&!d.runningId)return false;
+      const names=[...arr(d.mainIds),...arr(d.optionalIds),...arr(d.excludedIds)].map(id=>itemMap.get(id)?.title||'').join(' ');
+      return !query||[d.label,d.note,d.date,cityName(d.cityId),names,d.runningId?'corrida treino manhã':''].join(' ').toLocaleLowerCase('pt-BR').includes(query);
+    });
     $('#days-list').innerHTML=list.map(day=>{
-      const d=new Date(`${day.date}T12:00:00`), transfer=isTransfer(day), id=`day-${day.date}`;
-      const run=data.running.find(r=>r.id===day.runningId);
-      const main=transfer?'':dayAttractions(day.mainIds);
-      const optional=transfer||!$('#show-optionals').checked?'':dayAttractions(day.optionalIds,true);
-      return `<details class="day ${transfer?'transfer-day':''}" id="dia-${escape(day.date)}"><summary><time class="day-date" datetime="${escape(day.date)}"><strong>${escape(date(day.date,{day:'2-digit',month:'short'}))}</strong><span>${escape(date(day.date,{weekday:'short'}))}</span></time><div><span class="day-city">${escape(cityName(day.cityId))}</span><span class="day-title">${escape(day.label||'Um dia para aproveitar com calma')}</span><div class="day-summary-badges"><span class="badge ${transfer?'transfer':''}">${transfer?'Deslocamento · dia livre':'Sem pressa'}</span>${run?'<span class="badge">Treino opcional</span>':''}${day.date==='2027-02-06'?'<span class="badge essential">Dia de celebrar</span>':''}</div></div></summary><div class="day-body">${day.note?`<p class="day-intro">${escape(day.note)}</p>`:''}${transportHtml(day.transport)}${main}${optional}${run?`<div class="day-block optional"><p class="block-label">Corrida opcional · com luz do dia</p><p>${escape(run.route||run.title||'Treino leve, se houver disposição')}</p><div class="day-links"><a href="#corrida/${encodeURIComponent(run.id)}">Ver percurso e cuidados com o piso</a></div></div>`:''}<p class="relaxed-note ${transfer?'transfer-note':''}">${transfer?'Este dia não tem passeio obrigatório. Depois de chegar, sair só se houver disposição.':'Um passeio principal basta. Pausas, refeições e voltas sem destino fazem parte do dia.'}</p><div data-status-for="${escape(id)}">${reviewStatusHtml(id)}</div><div data-saved-for="${escape(id)}">${itemReviews(id).map(r=>savedReviewHtml(r)).join('')}</div>${reviewFormHtml(id,`${date(day.date)} · ${day.label||cityName(day.cityId)}`)}</div></details>`;
+      const transfer=isTransfer(day),id=`day-${day.date}`,run=data.running.find(r=>r.id===day.runningId);
+      const main=transfer?'':dayAttractions(day.mainIds,day);
+      const optional=transfer||!$('#show-optionals').checked?'':dayAttractions(day.optionalIds,day,'optional');
+      const excluded=transfer||!$('#show-optionals').checked?'':dayAttractions(day.excludedIds,day,'excluded');
+      return `<details class="day ${transfer?'transfer-day':''}" id="dia-${escape(day.date)}"><summary><time class="day-date" datetime="${escape(day.date)}"><strong>${escape(date(day.date,{day:'2-digit',month:'short'}))}</strong><span>${escape(date(day.date,{weekday:'short'}))}</span></time><div><span class="day-city">${escape(cityName(day.cityId))}</span><span class="day-title">${escape(day.label||'Um dia para aproveitar com calma')}</span><div class="day-summary-badges"><span class="badge ${transfer?'transfer':''}">${transfer?'Deslocamento · dia livre':'Sem pressa'}</span>${run?`<span class="badge">Corrida ${escape(run.startTime||'08:00')} · antes do café</span>`:''}${day.date==='2027-02-06'?'<span class="badge essential">Dia de celebrar</span>':''}</div></div></summary><div class="day-body">${day.note?`<p class="day-intro">${escape(day.note)}</p>`:''}${transportHtml(day.transport)}${day.walking?`<aside class="day-route"><h4>O passeio por esta região</h4><ul class="route-stops">${arr(day.walking.stops).map(stop=>`<li>${escape(stop)}</li>`).join('')}</ul>${day.walking.distance?`<p><strong>A pé:</strong> ${escape(day.walking.distance)}</p>`:''}${day.walking.transport?`<p><strong>Do hotel e volta:</strong> ${escape(day.walking.transport)}</p>`:''}${day.walking.note?`<p>${escape(day.walking.note)}</p>`:''}</aside>`:''}${runningHtml(run)}${run?'<p class="breakfast-note">Depois do treino: café da manhã no hotel onde passaram a noite. Conferir o horário do bufê; os passeios começam depois, com calma.</p>':!transfer?'<p class="breakfast-note">Começar o dia com café da manhã no hotel, sem pressa para sair.</p>':''}${main}${optional}${excluded}${day.cafePause?`<aside class="cafe-pause"><strong>Pausa sem compromisso</strong><p>${escape(day.cafePause)}</p></aside>`:''}<p class="relaxed-note ${transfer?'transfer-note':''}">${transfer?'Este dia não tem passeio programado. Depois de chegar, sair só se houver disposição.':'Este é um roteiro sugestivo para esta data. Pausas, refeições e mudar de ideia fazem parte do dia.'}</p><div data-status-for="${escape(id)}">${reviewStatusHtml(id)}</div><div data-saved-for="${escape(id)}">${itemReviews(id).map(r=>savedReviewHtml(r)).join('')}</div>${reviewFormHtml(id,`${date(day.date)} · ${day.label||cityName(day.cityId)}`)}</div></details>`;
     }).join('');
-    $('#day-count').textContent=filter==='all'?`${list.filter(d=>d.date>=(data.meta.europeArrival||'2027-01-13')).length} dias na Europa + saída em 12 jan`:`${list.length} dias no programa desta cidade`;
+    $('#day-count').textContent=`${list.length} datas no roteiro${runningOnly?' com treino pela manhã':''}`;
     $('#days-empty').hidden=list.length>0;
-  }
-  function renderAttractions() {
-    const query=$('#attraction-search').value.toLocaleLowerCase('pt-BR').trim(),city=$('#attraction-city').value,rec=$('#attraction-verdict').value;
-    const list=data.attractions.filter(a=>(city==='all'||a.cityId===city)&&(rec==='all'||verdict(a.recommendationInitial)===rec)&&(!query||[a.title,a.neighborhood,a.why,cityName(a.cityId)].join(' ').toLocaleLowerCase('pt-BR').includes(query)));
-    $('#attraction-count').textContent=`${list.length} lugar${list.length!==1?'es':''} para explorar`;
-    $('#attractions-list').innerHTML=list.map(a=>{
-      const v=verdict(a.recommendationInitial),booking=typeof a.requiresBooking==='string'?a.requiresBooking:a.requiresBooking?'Recomendado reservar com antecedência':'Normalmente sem reserva; conferir condições atuais';
-      return `<article class="attraction" id="lugar-${escape(a.id)}"><div class="attraction-top"><p class="attraction-location">${escape(cityName(a.cityId))}${a.neighborhood?` · ${escape(a.neighborhood)}`:''}</p><h3>${escape(a.title)}</h3><div class="attraction-tags"><span class="badge ${escape(v)}">Indicação inicial: ${labels[v]||'Talvez'}</span>${a.suggestedDuration?`<span class="badge">${escape(a.suggestedDuration)}</span>`:''}</div><p class="attraction-blurb">${escape(a.why||'Uma opção para conhecer no seu ritmo.')}</p></div><details><summary>Detalhes e revisão</summary><div class="attraction-detail"><dl class="detail-list">${a.winter?`<div><dt>No inverno</dt><dd>${escape(a.winter)}</dd></div>`:''}<div><dt>Quanto custa</dt><dd>${escape(currencyLabel(a.approxCost))}${a.costNote?`<br>${escape(a.costNote)}`:''}</dd></div><div><dt>Reserva</dt><dd>${escape(a.bookingNote||booking)}</dd></div></dl><div class="attraction-links">${link(a.mapsUrl,'Abrir Maps','button button-outline')}${link(a.hotelDirectionsUrl,'Caminho do hotel','button button-outline')}${a.bookingUrl?link(a.bookingUrl,'Reserva oficial','button button-outline'):arr(a.sourceUrls).length?link((a.requiresBooking&&arr(a.sourceUrls).find(u=>/ticket|entradas|billet|booking|reserv|shop/i.test(typeof u==='string'?u:u.url)))|| (typeof a.sourceUrls[0]==='string'?a.sourceUrls[0]:a.sourceUrls[0].url),a.requiresBooking?'Reserva / site oficial':'Site oficial','button button-outline'):''}</div><div data-status-for="${escape(a.id)}">${reviewStatusHtml(a.id)}</div><div data-saved-for="${escape(a.id)}">${itemReviews(a.id).map(r=>savedReviewHtml(r)).join('')}</div>${reviewFormHtml(a.id,a.title)}</div></details></article>`;
-    }).join('');
-    $('#attractions-empty').hidden=list.length>0;
-  }
-  function renderRunning() {
-    $('#running-list').innerHTML=data.running.map(r=>`<article class="running-card" id="corrida-${escape(r.id)}"><p class="running-distance">${escape(cityName(r.cityId))} · ${escape(date(r.date,{weekday:'short',day:'2-digit',month:'short'}))}${r.distanceKm?` · ${escape(r.distanceKm)} km`:''}</p><h3>${escape(r.route||r.title||'Uma corrida leve pela cidade')}</h3>${r.suggestedDuration?`<p>${escape(r.suggestedDuration)}</p>`:''}${r.why?`<p>${escape(r.why)}</p>`:''}${r.note?`<p>${escape(r.note)}</p>`:''}${r.surface?`<p><strong>Piso:</strong> ${escape(r.surface)}</p>`:''}${r.winter?`<p>${escape(r.winter)}</p>`:''}<p class="fine-print">${r.optional===false?'Prova já inscrita.':'Opcional: priorizar descanso e passeio quando fizer mais sentido.'}</p><div class="day-links">${link(r.mapsUrl,'Ver percurso no mapa','text-link')}${link(r.hotelDirectionsUrl,'Caminho do hotel','text-link')}</div></article>`).join('')||'<p class="empty">Os percursos aparecerão aqui quando estiverem definidos.</p>';
   }
   function renderSources() {
     $('#sources-list').innerHTML=data.sources.map(s=>`<article class="source-item">${link(s.url,s.title||s.label||'Fonte oficial')}${s.note?`<p>${escape(s.note)}</p>`:''}${s.checkedAt?`<p>Consultado em ${escape(date(String(s.checkedAt).slice(0,10),{day:'2-digit',month:'2-digit',year:'numeric'}))}</p>`:''}</article>`).join('');
@@ -114,42 +124,34 @@
   function render() {
     data.cities.forEach(c=>cityMap.set(c.id,c));
     data.attractions.forEach(a=>itemMap.set(a.id,a));
+    arr(data.retiredItems).forEach(a=>itemMap.set(a.id,a));
     data.days.forEach(d=>itemMap.set(`day-${d.date}`,{...d,id:`day-${d.date}`,title:`${date(d.date)} · ${d.label||cityName(d.cityId)}`}));
     const options=data.cities.map(c=>`<option value="${escape(c.id)}">${escape(c.name)}</option>`).join('');
-    $('#day-city').insertAdjacentHTML('beforeend',options);$('#attraction-city').insertAdjacentHTML('beforeend',options);
+    $('#day-city').insertAdjacentHTML('beforeend',options);
     const meta=data.meta;
     if(meta.startDate&&meta.endDate)$('#trip-dates').textContent=`${date(meta.europeArrival||meta.startDate,{day:'numeric',month:'long'})} a ${date(meta.endDate,{day:'numeric',month:'long',year:'numeric'})}`;
     $('#trip-strip').innerHTML=data.cities.map(c=>`<span><strong>${escape(c.name)}</strong>${c.stay?.nights?`<small>${c.stay.nights} noites</small>`:''}</span>`).join('');
-    renderDays();renderCities();renderAttractions();renderRunning();renderSources();renderReviewSummary();
+    renderDays();renderCities();renderSources();renderReviewSummary();
     $('#loading').hidden=true;$('#app-content').hidden=false;
     handleHash();
   }
   function draftFromForm(form) {
-    const id=form.dataset.reviewId, selected=$('.verdict-choice[aria-pressed=true]',form);
-    return {attractionId:id,itemTitle:form.dataset.title,verdict:selected?.dataset.verdict||'',comment:form.elements.comment.value.trim(),reviewer:form.elements.reviewer.value.trim()||reviewerName};
+    const selected=$('.verdict-choice[aria-pressed=true]',form);
+    return {attractionId:form.dataset.reviewId,itemTitle:form.dataset.title,verdict:selected?.dataset.verdict||'',comment:'',reviewer:'Israel',proposal:form.dataset.proposal,reviewedAt:new Date().toISOString()};
   }
-  function saveFormDraft(form) { const d=draftFromForm(form); drafts[d.attractionId]=d;persistDrafts(); $('.form-status',form).textContent='Rascunho neste aparelho. Exporte ou gere o PDF para compartilhar.';return d; }
-  function submitReview(form) {
-    const detail=saveFormDraft(form),status=$('.form-status',form);
-    if(!detail.verdict){status.textContent='Escolha Vale, Talvez ou Pular antes de guardar.';return;}
-    if(!detail.reviewer){status.textContent='Preencha seu nome para assinar a avaliação.';form.elements.reviewer.focus();return;}
-    drafts[detail.attractionId]={...detail,reviewedAt:new Date().toISOString()};persistDrafts();
-    status.textContent='Avaliação guardada neste aparelho. Exporte o arquivo ou gere o relatório para compartilhar.';
-    showToast('Guardado neste aparelho. Use o relatório ou o arquivo para compartilhar.');
+  function saveFormDraft(form) {
+    const d=draftFromForm(form);drafts[d.attractionId]=d;persistDrafts();$('.form-status',form).textContent='Escolha guardada neste aparelho.';return d;
   }
   function reviewRecords() {
-    return Object.values(drafts).filter(d=>d.verdict).map(d=>({itemId:d.attractionId,itemTitle:d.itemTitle,verdict:d.verdict,comment:d.comment||'',reviewer:d.reviewer||reviewerName||'',reviewedAt:d.reviewedAt||new Date().toISOString(),origin:'Rascunho neste aparelho'}));
+    return Object.values(drafts).filter(d=>d.verdict).map(d=>({itemId:d.attractionId,itemTitle:d.itemTitle,verdict:d.verdict,comment:d.comment||'',reviewer:d.reviewer||'Israel',proposal:d.proposal||proposalFor(d.attractionId),reviewedAt:d.reviewedAt||new Date().toISOString(),origin:'Escolha neste aparelho'}));
   }
   function assertComplete(records) {
-    if(!records.length){showToast('Marque Vale, Talvez ou Pular em pelo menos um dia ou lugar.');return false;}
-    const missing=records.find(r=>!r.reviewer?.trim());
-    if(missing){showToast('Preencha o nome de quem revisou antes de preparar o arquivo.');focusItem(missing.itemId);return false;}
-    return true;
+    if(!records.length){showToast('Marque Concordo, Não concordo ou Talvez em pelo menos um dia ou passeio.');return false;}return true;
   }
   function exportReviews() {
     const reviews=reviewRecords();
     if(!assertComplete(reviews))return;
-    const payload={type:'eurotour-review',schemaVersion:1,exportedAt:new Date().toISOString(),trip:'Europa 2027',reviews:reviews.map(({origin,...r})=>r)};
+    const payload={type:'eurotour-review',schemaVersion:1,itineraryRevision:data.meta.planningRevision,exportedAt:new Date().toISOString(),trip:'Europa 2027',reviews:reviews.map(({origin,...r})=>r)};
     const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json;charset=utf-8'}),url=URL.createObjectURL(blob),a=document.createElement('a');
     a.href=url;a.download=`revisao-eurotour-2027-${new Date().toISOString().slice(0,10)}.json`;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);
     showToast('Arquivo preparado. Envie o JSON ao Maicon para ele importar a revisão.');
@@ -161,7 +163,7 @@
     const reviews=[...own,...imported];
     if(!reviews.length){showToast('Ainda não há avaliações para o relatório.');return;}
     const grouped=new Map();reviews.forEach(r=>{const key=r.reviewer||'Revisor informado no arquivo';if(!grouped.has(key))grouped.set(key,[]);grouped.get(key).push(r);});
-    $('#review-report-content').innerHTML=`<p class="eyebrow">EUROPA 2027 · REVISÃO DO ROTEIRO</p><h2 id="review-report-title">Um olhar sobre a viagem.</h2><p>Relatório gerado em ${escape(new Intl.DateTimeFormat('pt-BR',{dateStyle:'long',timeStyle:'short'}).format(new Date()))}. ${reviews.length} ${reviews.length>1?'avaliações':'avaliação'}.</p><p class="report-note">Avaliações registradas neste aparelho e/ou importadas de arquivo. Este relatório não foi enviado nem publicado automaticamente.</p>${[...grouped].map(([name,rows])=>`<section class="report-group"><h3>Revisão de ${escape(name)}</h3>${rows.map(r=>`<article class="report-item"><div><span class="badge ${escape(r.verdict)}">${labels[r.verdict]}</span><h4>${escape(itemMap.get(r.itemId)?.title||r.itemTitle||r.itemId)}</h4></div>${r.comment?`<p>${escape(r.comment)}</p>`:'<p>Sem comentário adicional.</p>'}<p class="fine-print">${escape(r.origin)}${r.reviewedAt?` · ${escape(new Intl.DateTimeFormat('pt-BR',{dateStyle:'short',timeStyle:'short'}).format(new Date(r.reviewedAt)))}`:''}</p></article>`).join('')}</section>`).join('')}`;
+    $('#review-report-content').innerHTML=`<p class="eyebrow">EUROPA 2027 · REVISÃO DO ROTEIRO</p><h2 id="review-report-title">Um olhar sobre a viagem.</h2><p>Relatório gerado em ${escape(new Intl.DateTimeFormat('pt-BR',{dateStyle:'long',timeStyle:'short'}).format(new Date()))}. ${reviews.length} ${reviews.length>1?'avaliações':'avaliação'}.</p><p class="report-note">Avaliações registradas neste aparelho e/ou importadas de arquivo. Este relatório não foi enviado nem publicado automaticamente.</p>${[...grouped].map(([name,rows])=>`<section class="report-group"><h3>Revisão de ${escape(name)}</h3>${rows.map(r=>`<article class="report-item"><div><span class="badge ${escape(r.verdict)}">${labels[r.verdict]}</span><h4>${escape(r.itemTitle||itemMap.get(r.itemId)?.title||r.itemId)}</h4></div>${r.proposal?`<p>Proposta: ${escape(r.proposal)}</p>`:''}${r.comment?`<p>${escape(r.comment)}</p>`:''}<p class="fine-print">${escape(r.origin)}${r.reviewedAt?` · ${escape(new Intl.DateTimeFormat('pt-BR',{dateStyle:'short',timeStyle:'short'}).format(new Date(r.reviewedAt)))}`:''}</p></article>`).join('')}</section>`).join('')}`;
     const dialog=$('#review-report');if(!dialog.open)dialog.showModal();
   }
   function downloadReviewHtml() {
@@ -181,9 +183,10 @@
       if(typeof r.reviewer!=='string'||!r.reviewer.trim()||r.reviewer.length>80)throw new Error(`Nome inválido na avaliação ${index+1} (máximo 80 caracteres).`);
       if(r.comment!==undefined&&(typeof r.comment!=='string'||r.comment.length>2000))throw new Error(`Comentário inválido na avaliação ${index+1} (máximo 2.000 caracteres).`);
       if(r.itemTitle!==undefined&&(typeof r.itemTitle!=='string'||r.itemTitle.length>300))throw new Error(`Título inválido na avaliação ${index+1}.`);
+      if(r.proposal!==undefined&&(typeof r.proposal!=='string'||r.proposal.length>300))throw new Error(`Proposta inválida na avaliação ${index+1}.`);
       const when=r.reviewedAt||raw.exportedAt||importedAt;
       if(typeof when!=='string'||when.length>40||!/^\d{4}-\d{2}-\d{2}T/.test(when)||Number.isNaN(Date.parse(when)))throw new Error(`Data inválida na avaliação ${index+1}.`);
-      return {itemId:id,itemTitle:itemMap.get(id).title,verdict:r.verdict,reviewer:r.reviewer.trim(),comment:r.comment||'',reviewedAt:when,date:when,fileName,importedAt};
+      return {itemId:id,itemTitle:r.itemTitle||itemMap.get(id).title,proposal:r.proposal||proposalFor(id),verdict:r.verdict,reviewer:r.reviewer.trim(),comment:r.comment||'',reviewedAt:when,date:when,fileName,importedAt};
     });
   }
   async function importReviews(file) {
@@ -201,14 +204,21 @@
     finally{$('#import-review-file').value='';}
   }
   function focusItem(id) {
-    if(id.startsWith('day-')){const d=id.slice(4);$('#day-city').value='all';renderDays();const el=document.getElementById(`dia-${d}`);if(el){el.open=true;el.scrollIntoView({block:'start'});}return;}
-    $('#attraction-search').value='';$('#attraction-city').value='all';$('#attraction-verdict').value='all';renderAttractions();const el=document.getElementById(`lugar-${id}`);if(el){$('details',el).open=true;el.scrollIntoView({block:'start'});}
+    const day=id.startsWith('day-')?data.days.find(d=>d.date===id.slice(4)):data.days.find(d=>[...arr(d.mainIds),...arr(d.optionalIds),...arr(d.excludedIds)].includes(id)||d.runningId===id);
+    if(!day)return;
+    $('#day-city').value='all';$('#day-search').value='';$('#running-only').checked=false;$('#show-optionals').checked=true;$('#essential-only').checked=false;renderDays();
+    const dayElement=document.getElementById(`dia-${day.date}`);if(dayElement)dayElement.open=true;
+    const item=id.startsWith('day-')?dayElement:document.getElementById(`lugar-${id}`)||document.getElementById(`corrida-${id}`);
+    const details=item?.querySelector('details');if(details)details.open=true;
+    (item||dayElement)?.scrollIntoView({block:'start'});
   }
   function handleHash() {
     const hash=decodeURIComponent(location.hash.slice(1));
     if(hash.startsWith('dia/'))focusItem(`day-${hash.slice(4)}`);
     else if(hash.startsWith('lugar/'))focusItem(hash.slice(6));
-    else if(hash.startsWith('corrida/'))document.getElementById(`corrida-${hash.slice(8)}`)?.scrollIntoView({block:'start'});
+    else if(hash.startsWith('corrida/'))focusItem(hash.slice(8));
+    else if(hash==='corridas'){$('#running-only').checked=true;renderDays();$('#dias').scrollIntoView({block:'start'});}
+    else if(hash==='lugares')$('#dias').scrollIntoView({block:'start'});
     else if(hash)document.getElementById(hash)?.scrollIntoView({block:'start'});
   }
   document.addEventListener('click',event=>{
@@ -216,12 +226,10 @@
     if(choice){const form=choice.closest('form');$$('.verdict-choice',form).forEach(b=>b.setAttribute('aria-pressed',String(b===choice)));saveFormDraft(form);}
     if(event.target.closest('#submit-review-batch'))openReviewReport();
   });
-  document.addEventListener('input',event=>{const form=event.target.closest('.review-form');if(form)saveFormDraft(form);});
-  document.addEventListener('submit',event=>{if(event.target.matches('.review-form')){event.preventDefault();submitReview(event.target);}});
+  document.addEventListener('submit',event=>{if(event.target.matches('.review-form'))event.preventDefault();});
   $('#day-city').addEventListener('change',renderDays);$('#show-optionals').addEventListener('change',renderDays);$('#essential-only').addEventListener('change',renderDays);
-  $('#attraction-search').addEventListener('input',renderAttractions);$('#attraction-city').addEventListener('change',renderAttractions);$('#attraction-verdict').addEventListener('change',renderAttractions);
-  $('#reviewer-name').value=reviewerName;
-  $('#reviewer-name').addEventListener('input',event=>{reviewerName=event.target.value.trim();try{localStorage.setItem('eurotour-2027-reviewer-name',reviewerName);}catch(_){}$$('.review-form input[name=reviewer]').forEach(input=>{if(!input.value.trim())input.value=reviewerName;});});
+  $('#day-search').addEventListener('input',renderDays);$('#running-only').addEventListener('change',renderDays);
+  $('#nav-running').addEventListener('click',()=>{$('#running-only').checked=true;$('#day-city').value='all';$('#day-search').value='';renderDays();});
   $('#download-review-html').addEventListener('click',downloadReviewHtml);
   $('#review-report-button').addEventListener('click',openReviewReport);
   $('#export-reviews').addEventListener('click',exportReviews);
