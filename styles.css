@@ -18,3 +18,7 @@
 @media print{.dated-attraction,.dated-running,.day-route{break-inside:avoid}.day{break-inside:auto}.day-body{padding-left:0}.compact-review{display:none}.running-policy{background:white;border:1px solid #ddd}.day-body .attraction-top{padding:12px}.day-body .attraction-detail{padding:0 12px 12px}.day-body .attraction details>summary{display:none}.dated-running details>summary{display:none}}
 
 .dated-attraction>.compact-review{padding:16px 20px;margin-top:0}.source-details>summary{min-height:44px;cursor:pointer;font-weight:650;padding:10px 0}.review-proposal{font-size:.9rem;color:var(--muted)}@media(max-width:600px){.dated-attraction>.compact-review{padding-inline:18px}}
+
+.day{scroll-margin-top:12px}
+
+.dated-attraction,.dated-running{scroll-margin-top:12px}

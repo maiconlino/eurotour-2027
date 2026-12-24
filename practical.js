@@ -14,5 +14,5 @@
     };
     document.querySelector('#phrase-language').addEventListener('change', draw); draw();
   }
-  init().catch(() => { document.querySelector('#entry-summary').innerHTML = '<p>Confira os requisitos no <a href="https://www.gov.uk/eta" target="_blank" rel="noopener noreferrer">GOV.UK</a> e no <a href="https://travel-europe.europa.eu/" target="_blank" rel="noopener noreferrer">portal oficial da União Europeia</a>.</p>'; });
+  init().catch(() => { document.querySelector('#entry-summary').innerHTML = '<p>Confira os requisitos no <a href="https://www.gov.uk/eta" target="_blank" rel="noopener noreferrer">GOV.UK</a> e no <a href="https://travel-europe.europa.eu/" target="_blank" rel="noopener noreferrer">portal oficial da União Europeia</a>.</p>'; }).finally(() => window.dispatchEvent(new Event('practical:ready')));
 })();

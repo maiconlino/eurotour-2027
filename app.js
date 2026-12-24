@@ -210,7 +210,7 @@
     const dayElement=document.getElementById(`dia-${day.date}`);if(dayElement)dayElement.open=true;
     const item=id.startsWith('day-')?dayElement:document.getElementById(`lugar-${id}`)||document.getElementById(`corrida-${id}`);
     const details=item?.querySelector('details');if(details)details.open=true;
-    (item||dayElement)?.scrollIntoView({block:'start'});
+    (item||dayElement)?.scrollIntoView({block:'start',behavior:'instant'});
   }
   function handleHash() {
     const hash=decodeURIComponent(location.hash.slice(1));
@@ -238,6 +238,7 @@
   $('#close-review-report').addEventListener('click',()=>$('#review-report').close());
   $('#print-review-report').addEventListener('click',()=>{document.body.classList.add('print-review-only');window.print();});
   window.addEventListener('hashchange',handleHash);
+  window.addEventListener('practical:ready',()=>{if(data&&location.hash)handleHash();});
   window.addEventListener('beforeprint',()=>{if(!document.body.classList.contains('print-review-only'))$$('details').forEach(d=>{d.dataset.wasOpen=String(d.open);d.open=true;});});
   window.addEventListener('afterprint',()=>{document.body.classList.remove('print-review-only');$$('details[data-was-open]').forEach(d=>{d.open=d.dataset.wasOpen==='true';delete d.dataset.wasOpen;});});
   window.EurotourApp={getDrafts:()=>Object.values(drafts),getData:()=>data,focusItem,exportReviews,openReviewReport,validateImport};
